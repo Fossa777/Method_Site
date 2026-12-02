@@ -503,39 +503,66 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  let preferred;
-  try {
-    preferred = localStorage.getItem(storageKey);
-  } catch (_) {
-    return;
-  }
-  if (!["f", "fo", "fos"].includes(preferred) || preferred === currentLevel) return;
-
   
   
-  let fromThisSite = false;
-  try {
-    fromThisSite = Boolean(document.referrer) &&
-      new URL(document.referrer).origin === location.origin;
-  } catch (_) {}
-  if (!fromThisSite) return;
-
-  const target = Array.from(links).find(link => link.dataset.fossaLevel === preferred);
-  if (!target) return;
-
-  
-  fetch(target.href, { method: "HEAD", credentials: "same-origin" })
-    .then(response => {
-      if (!response.ok) return;
-      
-      const wanted = new URL(target.href);
+  async function checkLevel(link) {
+    if (link.dataset.fossaLevel === currentLevel) return true;
+    try {
+      let response = await fetch(link.href, {
+        method: "HEAD", credentials: "same-origin", cache: "no-cache"
+      });
+      if ([405, 501].includes(response.status)) {
+        response = await fetch(link.href, {
+          method: "GET", credentials: "same-origin", cache: "no-cache"
+        });
+      }
+      if ([404, 410].includes(response.status)) return false;
+      if (!response.ok) return null;
+      const wanted = new URL(link.href);
       const actual = new URL(response.url);
-      if (actual.origin !== wanted.origin || actual.pathname !== wanted.pathname) return;
-      location.replace(target.href);
-    })
-    .catch(() => {
+      const normalize = path => path.replace(/\/+$/, "");
+      if (wanted.origin !== actual.origin ||
+          normalize(wanted.pathname) !== normalize(actual.pathname)) return false;
+      return true;
+    } catch (_) {
       
-    });
+      return null;
+    }
+  }
+
+  Promise.all(Array.from(links, async link => ({
+    link, exists: await checkLevel(link)
+  }))).then(results => {
+    for (const { link, exists } of results) {
+      if (exists === false) link.remove();
+    }
+    const remaining = results.filter(result => result.exists !== false);
+    if (remaining.length <= 1) {
+      switcher.style.display = "none";
+    }
+
+    let preferred;
+    try {
+      preferred = localStorage.getItem(storageKey);
+    } catch (_) {
+      return;
+    }
+    if (!["f", "fo", "fos"].includes(preferred) || preferred === currentLevel) return;
+
+    
+    let fromThisSite = false;
+    try {
+      fromThisSite = Boolean(document.referrer) &&
+        new URL(document.referrer).origin === location.origin;
+    } catch (_) {}
+    if (!fromThisSite) return;
+
+    const target = results.find(({ link, exists }) =>
+      exists === true && link.dataset.fossaLevel === preferred
+    );
+    if (target) location.replace(target.link.href);
+    
+  });
 })();
 </script>
 
@@ -6261,11 +6288,11 @@ Petty, B.D., Francis-Floyd, R., Yanong, R.P.E., 2024. <em>Bacterial Diseases of 
   <h2>See also</h2><br>
   
   <div class="related-links-items" style="display:flex; flex-wrap:wrap; align-items:flex-start; column-gap:16px; row-gap:12px;"><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/en/posts/fungi/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Fungal structures in fish:<br>colonization or invasive process</a>
+        <a href="https://fossamethod.ru/en/posts/index_fish_scrab/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Traditions Instead of Science.<br>III</a>
         <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/Fungi.webp" alt="Fungal structures in fish: colonization or invasive process" loading="lazy">
+              <img src="https://fossamethod.ru/images/covers/index_fish_scrab.webp" alt="Traditions Instead of Science. III" loading="lazy">
             </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Fungal structures in fish: colonization or invasive process</span><span class="hoverlink-desc">Fungal structures in fish may represent either surface colonization or an invasive process. This article discusses morphological features, …</span></span>
+            <span class="hoverlink-title">Traditions Instead of Science. III</span><span class="hoverlink-desc">A fish rubs against the substrate — but is it really “itching,” let alone “scratching its gills”? We examine where observation ends and …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
         <a href="https://fossamethod.ru/en/posts/index_desease/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Traditions Instead of Science.<br>II</a>
@@ -6275,25 +6302,11 @@ Petty, B.D., Francis-Floyd, R., Yanong, R.P.E., 2024. <em>Bacterial Diseases of 
             <span class="hoverlink-title">Traditions Instead of Science. II</span><span class="hoverlink-desc">Why a familiar treatment protocol does not automatically become evidence-based therapy. Using FMC as an example, we examine how …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/en/posts/fish-autopsy-myth/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Is It Ever Too<br>Late for a Fish<br>Autopsy?</a>
+        <a href="https://fossamethod.ru/en/posts/fossa-method/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Fossa Method</a>
         <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/autopsy_fish.jpg" alt="Is It Ever Too Late for a Fish Autopsy?" loading="lazy">
+              <img src="https://fossamethod.ru/images/covers/fossa-method.webp" alt="Fossa Method" loading="lazy">
             </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Is It Ever Too Late for a Fish Autopsy?</span><span class="hoverlink-desc">Debunking the myth: why you can examine a fish hours after death—not just in the first 30 minutes.</span></span>
-        </span>
-      </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/en/posts/operation/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Surgical Procedures on Aquatic<br>Animals</a>
-        <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/Hirurg.webp" alt="Surgical Procedures on Aquatic Animals" loading="lazy">
-            </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Surgical Procedures on Aquatic Animals</span><span class="hoverlink-desc">A Guide on performing surgical procedures on fish.</span></span>
-        </span>
-      </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/en/posts/ichthyophthirius/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Ichthyophthiriosis Without Myths</a>
-        <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/Ichthyophthirius.webp" alt="Ichthyophthiriosis Without Myths" loading="lazy">
-            </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Ichthyophthiriosis Without Myths</span><span class="hoverlink-desc">A science-based analysis of Ichthyophthirius multifiliis: life cycle, cyst terminology, the myth of parasite ubiquity, and real mechanisms …</span></span>
+            <span class="hoverlink-title">Fossa Method</span><span class="hoverlink-desc">Observation, constraints, models, understanding, and the search for mechanisms. A collection of principles that gradually emerged from …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
         <a href="https://fossamethod.ru/en/posts/medicines_poisons/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Two Sides of One<br>Dosage</a>
@@ -6301,6 +6314,20 @@ Petty, B.D., Francis-Floyd, R., Yanong, R.P.E., 2024. <em>Bacterial Diseases of 
               <img src="https://fossamethod.ru/images/covers/nematoda_fish.webp" alt="Two Sides of One Dosage" loading="lazy">
             </span><span class="hoverlink-content">
             <span class="hoverlink-title">Two Sides of One Dosage</span><span class="hoverlink-desc">Aquarium medications: remedy or threat? Pros and cons of antibiotics, formalin, methylene blue, malachite green, and the FMC mixture.</span></span>
+        </span>
+      </span><span class="hoverlink-wrap">
+        <a href="https://fossamethod.ru/en/posts/goussia/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Fish coccidia: Goussia</a>
+        <span class="hoverlink-card"><span class="hoverlink-thumb">
+              <img src="https://fossamethod.ru/images/covers/Goussia.webp" alt="Fish coccidia: Goussia" loading="lazy">
+            </span><span class="hoverlink-content">
+            <span class="hoverlink-title">Fish coccidia: Goussia</span><span class="hoverlink-desc">Coccidia of the genus Goussia in fish. Morphology of oocysts, sporocysts, and sporozoites, with diagnostic interpretation of microscopic …</span></span>
+        </span>
+      </span><span class="hoverlink-wrap">
+        <a href="https://fossamethod.ru/en/posts/cryptocaryon-control/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Cryptocaryonosis: killing the parasite<br>or treating the water?</a>
+        <span class="hoverlink-card"><span class="hoverlink-thumb">
+              <img src="https://fossamethod.ru/images/covers/cryptocaryon-treatment.webp" alt="Cryptocaryonosis: killing the parasite or treating the water?" loading="lazy">
+            </span><span class="hoverlink-content">
+            <span class="hoverlink-title">Cryptocaryonosis: killing the parasite or treating the water?</span><span class="hoverlink-desc">A practical analysis of cryptocaryonosis treatment in marine fish: why killing the parasite should not become more important than the …</span></span>
         </span>
       </span></div>
 </section>
