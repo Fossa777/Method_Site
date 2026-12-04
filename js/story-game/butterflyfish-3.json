@@ -255,7 +255,7 @@
                 "content": [
                     "Осмотрена погибшая рыба.\n\nВ препаратах со слизью видны инфузории, длинные бактериальные формы и клеточный детрит.",
                     {
-                        "image": "https://fossamethod.ru/images/Story/ciliate_skin.gif"
+                        "image": "https://fossamethod.ru/images/Story/ciliate_skin.webp"
                     },
                     {
                         "option": "Взять слизь с живых рыб",
@@ -323,7 +323,7 @@
                 "content": [
                     "Мазок с поверхности тела живой рыбы.\n\nВ поле зрения слизь, клеточный детрит, длинные бактериальные формы и подвижные инфузории.",
                     {
-                        "image": "https://fossamethod.ru/images/Story/ciliate_jills_2.gif"
+                        "image": "https://fossamethod.ru/images/Story/ciliate_jills_2.webp"
                     },
                     {
                         "option": "Осмотреть жабры",
@@ -379,7 +379,7 @@
                 "content": [
                     "Проверка жабр. Жабры бледные. Слизи на жабрах больше обычного.\n\nВ промыве жабр видны инфузории, длинные бактериальные формы, слизь и клеточный детрит.",
                     {
-                        "image": "https://fossamethod.ru/images/Story/ciliate_jills_2.gif"
+                        "image": "https://fossamethod.ru/images/Story/ciliate_jills_2.webp"
                     },
                     {
                         "option": "Собрать материал с живых рыб и жабр, проверить окрашенные препараты",
@@ -458,7 +458,7 @@
                 "content": [
                     "Большее увеличение.\n\nИнфузории видны отчётливо. В препарате также есть слизь, клеточный детрит и длинные бактериальные формы.",
                     {
-                        "image": "https://fossamethod.ru/images/Story/ciliate_jills_1.gif"
+                        "image": "https://fossamethod.ru/images/Story/ciliate_jills_1.webp"
                     },
                     {
                         "option": "Собрать материал с живых рыб и жабр, проверить окрашенные препараты",
@@ -608,7 +608,7 @@
                 "content": [
                     "Дополнительно осмотрены жабры погибшей рыбы.\n\nЖабры бледные, со слизью. В препаратах видны инфузории, длинные бактериальные формы и клеточный детрит.",
                     {
-                        "image": "https://fossamethod.ru/images/Story/ciliate_jills_1.gif"
+                        "image": "https://fossamethod.ru/images/Story/ciliate_jills_1.webp"
                     },
                     {
                         "option": "Собрать материал с живых рыб и жабр, проверить окрашенные препараты",

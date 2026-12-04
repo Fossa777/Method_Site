@@ -999,7 +999,7 @@ export const quiz = [
       "ru": "Вывод",
       "en": "Conclusion"
     },
-    "image": "/images/test/cryptocaryon_trophont.gif",
+    "image": "/images/test/cryptocaryon_trophont.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -3385,7 +3385,7 @@ export const quiz = [
       "ru": "Решение",
       "en": "Decision"
     },
-    "image": "/images/test/hexamitids.gif",
+    "image": "/images/test/hexamitids.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -3485,7 +3485,7 @@ export const quiz = [
       "ru": "Значение",
       "en": "Significance"
     },
-    "image": "/images/test/hexamitids.gif",
+    "image": "/images/test/hexamitids.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -3585,7 +3585,7 @@ export const quiz = [
       "ru": "Вывод",
       "en": "Conclusion"
     },
-    "image": "/images/test/trichomonads.gif",
+    "image": "/images/test/trichomonads.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -3686,7 +3686,7 @@ export const quiz = [
       "ru": "Значение",
       "en": "Significance"
     },
-    "image": "/images/test/dactylogyrus.gif",
+    "image": "/images/test/dactylogyrus.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -3787,7 +3787,7 @@ export const quiz = [
       "ru": "Вывод",
       "en": "Conclusion"
     },
-    "image": "/images/test/dactylogyrus.gif",
+    "image": "/images/test/dactylogyrus.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -3889,7 +3889,7 @@ export const quiz = [
       "ru": "Следующий шаг",
       "en": "Next step"
     },
-    "image": "/images/test/dactylogyrus.gif",
+    "image": "/images/test/dactylogyrus.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -3989,7 +3989,7 @@ export const quiz = [
       "ru": "Причина",
       "en": "Cause"
     },
-    "image": "/images/test/dactylogyrus.gif",
+    "image": "/images/test/dactylogyrus.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -4092,7 +4092,7 @@ export const quiz = [
       "ru": "Наблюдение",
       "en": "Observation"
     },
-    "image": "/images/test/cryptobia.gif",
+    "image": "/images/test/cryptobia.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -4192,7 +4192,7 @@ export const quiz = [
       "ru": "Диагноз",
       "en": "Diagnosis"
     },
-    "image": "/images/test/cryptobia.gif",
+    "image": "/images/test/cryptobia.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -4292,7 +4292,7 @@ export const quiz = [
       "ru": "Определение",
       "en": "Identification"
     },
-    "image": "/images/test/dactylogyrus.gif",
+    "image": "/images/test/dactylogyrus.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -4392,7 +4392,7 @@ export const quiz = [
       "ru": "Значение",
       "en": "Significance"
     },
-    "image": "/images/test/trichodina.gif",
+    "image": "/images/test/trichodina.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -4492,7 +4492,7 @@ export const quiz = [
       "ru": "Вывод",
       "en": "Conclusion"
     },
-    "image": "/images/test/cryptobia.gif",
+    "image": "/images/test/cryptobia.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",
@@ -4592,7 +4592,7 @@ export const quiz = [
       "ru": "Следующий шаг",
       "en": "Next step"
     },
-    "image": "/images/test/cryptocaryon_trophont.gif",
+    "image": "/images/test/cryptocaryon_trophont.webp",
     "mediaType": "microscope",
     "caption": {
       "ru": "",

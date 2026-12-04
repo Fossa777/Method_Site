@@ -397,7 +397,7 @@
 
     {
       "id": "cryptobia",
-      "image": "cryptobia.gif",
+      "image": "cryptobia.webp",
       "label": "Cryptobia",
       "effects": {
         "intestinal_flagellates": 6
@@ -406,7 +406,7 @@
 
     {
       "id": "hexamitids",
-      "image": "hexamitids.gif",
+      "image": "hexamitids.webp",
       "label": "Hexamitids",
       "effects": {
         "intestinal_flagellates": 8,
@@ -416,7 +416,7 @@
 
     {
       "id": "trichomonads",
-      "image": "trichomonads.gif",
+      "image": "trichomonads.webp",
       "label": "Trichomonads",
       "effects": {
         "intestinal_flagellates": 6
@@ -424,7 +424,7 @@
     },
       {
   "id": "nictotherus",
-  "image": "nictotherus.gif",
+  "image": "nictotherus.webp",
   "label": "Nictotherus",
   "effects": {
     "intestinal_ciliates": 7,
@@ -487,7 +487,7 @@
   "references": [
         {
   "id": "dactylogyrus",
-  "image": "dactylogyrus.gif",
+  "image": "dactylogyrus.webp",
   "label": "Dactylogyrus",
   "effects": {
     "skin_monogeneans": 8,
@@ -496,7 +496,7 @@
 },
 {
   "id": "ichthyobodo",
-  "image": "ichthyobodo.gif",
+  "image": "ichthyobodo.webp",
   "label": "Ichthyobodo",
   "effects": {
     "skin_flagellates": 8,
@@ -505,7 +505,7 @@
 },
 {
   "id": "capsalid",
-  "image": "capsalid.gif",
+  "image": "capsalid.webp",
   "label": "Capsalid",
   "effects": {
     "skin_monogeneans": 8,
@@ -514,7 +514,7 @@
 },
 {
   "id": "cryptocaryon_theront",
-  "image": "cryptocaryon_theront.gif",
+  "image": "cryptocaryon_theront.webp",
   "label": "Cryptocaryon theront",
   "effects": {
     "skin_large_white_spots": 7,
@@ -523,7 +523,7 @@
 },
 {
   "id": "cryptocaryon_trophont",
-  "image": "cryptocaryon_trophont.gif",
+  "image": "cryptocaryon_trophont.webp",
   "label": "Cryptocaryon trophont",
   "effects": {
     "skin_large_white_spots": 8,
@@ -532,7 +532,7 @@
 },
       {
   "id": "ichthyophthirius",
-  "image": "ichthyophthirius.gif",
+  "image": "ichthyophthirius.webp",
   "label": "Ichthyophthirius",
   "effects": {
     "skin_large_white_spots": 8,
@@ -552,7 +552,7 @@
 },
 {
   "id": "trichodina",
-  "image": "trichodina.gif",
+  "image": "trichodina.webp",
   "label": "Trichodina",
   "effects": {
     "skin_ciliates": 7,
