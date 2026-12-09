@@ -420,7 +420,33 @@ document.addEventListener('DOMContentLoaded', () => {
 <section class="fossa-microscope-page" aria-label="Virtual microscope">
   <header class="fossa-microscope-page__header">
     <div class="fossa-microscope-page__heading">
-      <h1>Virtual Microscope</h1>
+      <div class="fossa-microscope-page__title-row">
+        <h1>Virtual Microscope</h1>
+        <link rel="stylesheet" href="https://fossamethod.ru/css/microscope-download.min.50beedea11b9966899c156393486408d6334bd361066fad376bd2112d5bc8877.css" integrity="sha256-UL7t6hG5lmiZwVY5NIZAjWM0vTYQZvrTdr0hEtW8iHc=">
+<button type="button" class="fossa-app-download" aria-haspopup="dialog" aria-controls="fossa-app-dialog" aria-expanded="false">
+  <svg class="fossa-app-download__robot" viewBox="0 0 24 20" width="22" height="19" aria-hidden="true" focusable="false">
+    <path d="M5.2 7 2.8 2m16 5 2.4-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M1 18a11 11 0 0 1 22 0Z" fill="currentColor"/>
+    <g fill="var(--fossa-download-bg)"><circle cx="7" cy="13.2" r="1.1"/><circle cx="17" cy="13.2" r="1.1"/></g>
+  </svg>
+  <span>Download for Android™</span>
+  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
+</button>
+<dialog id="fossa-app-dialog" class="fossa-app-dialog" aria-labelledby="fossa-app-title" aria-describedby="fossa-app-subtitle">
+  <button type="button" class="fossa-app-dialog__close" aria-label="Close" autofocus>×</button>
+  <h2 id="fossa-app-title">FossaMicroscope</h2>
+  <p id="fossa-app-subtitle">Free · No ads</p>
+  <img class="fossa-app-dialog__qr" src="https://fossamethod.ru/images/fossamicroscope-download-qr.svg" width="184" height="184" alt="QR code to download FossaMicroscope">
+  <p class="fossa-app-dialog__hint">Scan to download</p>
+  <a class="fossa-app-dialog__apk" href="https://github.com/Fossa777/FossaMicroscope-Android/releases/latest/download/FossaMicroscope.apk">
+    <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
+    Download APK
+  </a>
+  <a class="fossa-app-dialog__license" href="https://fossamethod.ru/en/license/">License and copyright</a>
+</dialog>
+<script src="https://fossamethod.ru/js/microscope-download.min.5a547bbc9478d47c863fe9f708c10f5cbb84da2f49a855b2688124aa7e3c9c33.js" integrity="sha256-WlR7vJR41HyGP&#43;n3CMEPXLuE2i9JqFWyaIEkqn48nDM=" defer></script>
+
+      </div>
     </div>
     <div class="fossa-microscope-page__actions">
       <span class="fossa-microscope-page__f11" 
@@ -3918,6 +3944,14 @@ if (specimens.length > 0) {
 
 
   </div>
+  <footer class="fossa-microscope-page__android-footer">
+    <div class="fossa-android-notice">
+  <p>Android is a trademark of Google LLC.</p>
+  <p>The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/" rel="license">Creative Commons 3.0 Attribution License</a>.</p>
+  <p>The icon is adapted: head only, recolored. <a href="https://developer.android.com/distribute/marketing-tools/brand-guidelines">Android brand guidelines</a>.</p>
+</div>
+
+  </footer>
 </section>
 
 <script>
