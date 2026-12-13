@@ -2,6 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://fossamethod.ru/en/posts/aquarium-data/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://fossamethod.ru/ru/posts/aquarium-data/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://fossamethod.ru/en/posts/aquarium-data/"
+                />
+  </url><url>
     <loc>https://fossamethod.ru/en/f/biotop/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -249,11 +262,14 @@
                 href="https://fossamethod.ru/en/f/index_fish_scrab/"
                 />
   </url><url>
-    <loc>https://fossamethod.ru/en/tags/biotope/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+    <loc>https://fossamethod.ru/en/tags/animal-records/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/automation/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/en/categories/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -265,14 +281,17 @@
                 href="https://fossamethod.ru/en/categories/"
                 />
   </url><url>
-    <loc>https://fossamethod.ru/en/tags/environmental-stability/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+    <loc>https://fossamethod.ru/en/tags/data-analysis/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://fossamethod.ru/en/tags/fishkeeping/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+    <loc>https://fossamethod.ru/en/tags/database/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/fish-pathology/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/en/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -283,6 +302,50 @@
                 hreflang="en"
                 href="https://fossamethod.ru/en/"
                 />
+  </url><url>
+    <loc>https://fossamethod.ru/en/posts/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://fossamethod.ru/ru/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://fossamethod.ru/en/posts/"
+                />
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/public-aquarium/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/categories/public-aquarium-operations/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/statistics/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/</loc>
+    <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://fossamethod.ru/ru/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://fossamethod.ru/en/tags/"
+                />
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/biotope/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/environmental-stability/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/fishkeeping/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/en/f/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
@@ -299,32 +362,6 @@
   </url><url>
     <loc>https://fossamethod.ru/en/categories/myths-and-reality/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://fossamethod.ru/en/posts/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="https://fossamethod.ru/ru/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://fossamethod.ru/en/posts/"
-                />
-  </url><url>
-    <loc>https://fossamethod.ru/en/tags/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="https://fossamethod.ru/ru/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://fossamethod.ru/en/tags/"
-                />
   </url><url>
     <loc>https://fossamethod.ru/en/tags/water-chemistry/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
@@ -358,9 +395,6 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/en/tags/bacteria/</loc>
-    <lastmod>2026-10-23T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://fossamethod.ru/en/tags/fish-pathology/</loc>
     <lastmod>2026-10-23T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/en/fo/</loc>
