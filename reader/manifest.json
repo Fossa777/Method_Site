@@ -1,0 +1,2297 @@
+{
+  "schemaVersion": 2,
+  "version": "becfe2c88923ada5b45d13d83b5c7800fcc77c77a0c45ccccd1d650975e3a2a8",
+  "contentBase": "revisions/becfe2c88923ada5b45d13d83b5c7800fcc77c77a0c45ccccd1d650975e3a2a8/",
+  "origin": "https://fossamethod.ru/",
+  "indices": [
+    {
+      "language": "ru",
+      "file": "indices/ru/index.json",
+      "sha256": "6b9ca25017523c901fa36a59ddc5d7aad4ddeedb7d98920b59f0b2f7e234be8e",
+      "entries": 124
+    },
+    {
+      "language": "en",
+      "file": "indices/en/index.json",
+      "sha256": "575a880d03a6bb9f7a79b8a95c90122615b543bf6226b16de17a7c22decfe4e8",
+      "entries": 118
+    }
+  ],
+  "articles": [
+    {
+      "id": "/en/f/biotop/",
+      "language": "en",
+      "file": "site/en/f/biotop/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "Biotope",
+        "Water Chemistry",
+        "Fishkeeping",
+        "Water Quality",
+        "Environmental Stability"
+      ],
+      "description": "Should aquarium conditions be just like those in nature? Exploring what fish really need to live long, healthy lives.",
+      "keywords": "biotope aquarium,natural fishkeeping conditions,biotope,humic acids,water acidity,aquarium pH,biological balance,water quality,water exchange,water changes,aquarium substrate,aquascaping,fishkeeping,fish health",
+      "latinNames": [],
+      "version": "33fa932703f8072d186b7a180dcae75a47176df2c8e0a728b4d927d93f7f6a48",
+      "sha256": "33fa932703f8072d186b7a180dcae75a47176df2c8e0a728b4d927d93f7f6a48"
+    },
+    {
+      "id": "/en/f/finerosion/",
+      "language": "en",
+      "file": "site/en/f/finerosion/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "fins",
+        "diagnosis",
+        "aquarium",
+        "critical thinking"
+      ],
+      "description": "A fish's fins are breaking down. Does that mean bacterial fin rot? A simple demonstration with a fin ray shows why appearance alone cannot reveal the cause.",
+      "keywords": "frayed fins in fish,fin rot,damaged fish fins,fin erosion,bacteria in fish,aquarium fish",
+      "latinNames": [],
+      "version": "394db232cd8a06e56883a4c29b87c09d76c1352abcb1d3c06fe3a578bd388845",
+      "sha256": "394db232cd8a06e56883a4c29b87c09d76c1352abcb1d3c06fe3a578bd388845"
+    },
+    {
+      "id": "/en/f/index_desease/",
+      "language": "en",
+      "file": "site/en/f/index_desease/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "critical thinking",
+        "treatment"
+      ],
+      "description": "Why ten minutes in a medicated bath does not necessarily mean a fish has recovered. A simple story about FMC, parasites, and the habit of treating fish by following a routine.",
+      "keywords": "FMC,aquarium fish treatment,medicated bath,fish parasites,formalin,diagnosis",
+      "latinNames": [],
+      "version": "162d59ef0debecf55ba73f9968fd193a5d9819032bed5973a5b1243f0cbd2c92",
+      "sha256": "162d59ef0debecf55ba73f9968fd193a5d9819032bed5973a5b1243f0cbd2c92"
+    },
+    {
+      "id": "/en/f/index_fish_scrab/",
+      "language": "en",
+      "file": "site/en/f/index_fish_scrab/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnosis"
+      ],
+      "description": "A fish rubs against rocks — does that mean it has parasites? Why a single movement cannot tell us what is happening to its skin or gills.",
+      "keywords": "fish scratching,fish rubbing against rocks,fish behavior,fish parasites,gills,fish disease diagnosis",
+      "latinNames": [],
+      "version": "52d97d6fa4deed9d1b8c3feb1efe2cf659de95958a499fede33921053b732930",
+      "sha256": "52d97d6fa4deed9d1b8c3feb1efe2cf659de95958a499fede33921053b732930"
+    },
+    {
+      "id": "/en/f/index_granulomas/",
+      "language": "en",
+      "file": "site/en/f/index_granulomas/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnosis"
+      ],
+      "description": "Two fish spleens have similar-looking white nodules. Why appearance alone cannot tell us whether mycobacteria are responsible.",
+      "keywords": "granulomas in fish,white nodules in fish,fish tuberculosis,mycobacteriosis,fish disease diagnosis",
+      "latinNames": [],
+      "version": "14cf16a63e203cacce9f605f90a0d3a8e862dd1bae652a34856af94548da4548",
+      "sha256": "14cf16a63e203cacce9f605f90a0d3a8e862dd1bae652a34856af94548da4548"
+    },
+    {
+      "id": "/en/f/index_metod/",
+      "language": "en",
+      "file": "site/en/f/index_metod/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnostics"
+      ],
+      "description": "How three staining methods applied to samples from the same angelfish spleen helped reveal bacteria—and why seeing them is not the same as making a diagnosis.",
+      "keywords": "fish microscopy,bacterial staining,fuchsin,angelfish,fish diagnostics",
+      "latinNames": [],
+      "version": "0a4640f170c563d0f6cb01f594cbf8545081ee3270c1bcf8447c8d4baa896044",
+      "sha256": "0a4640f170c563d0f6cb01f594cbf8545081ee3270c1bcf8447c8d4baa896044"
+    },
+    {
+      "id": "/en/f/stress/",
+      "language": "en",
+      "file": "site/en/f/stress/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "Stress",
+        "Physiology",
+        "Immunity",
+        "Diagnostics"
+      ],
+      "description": "Stress is a natural physiological response, not a universal explanation for disease in fish. The roles of adrenaline and cortisol, their effects on immunity, and the diagnostic value of the term.",
+      "keywords": "stress in fish,aquarium fish,cortisol,adrenaline,fish immunity,stress response,homeostasis,adaptation,ichthyopathology,fish disease diagnosis,Fossa Method",
+      "latinNames": [],
+      "version": "4e7b3b0043fc8ce6624e882ef6d572462cc07fdc5bd9c769513f0a0bed0b45dc",
+      "sha256": "4e7b3b0043fc8ce6624e882ef6d572462cc07fdc5bd9c769513f0a0bed0b45dc"
+    },
+    {
+      "id": "/en/f/twigs_and_sticks/",
+      "language": "en",
+      "file": "site/en/f/twigs_and_sticks/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "microscopy",
+        "diagnostics",
+        "bacteria"
+      ],
+      "description": "Red rods in a fish specimen: why they are not necessarily mycobacteria, how dangerous nocardiosis can be, and why staining cannot guide treatment on its own.",
+      "keywords": "rod-shaped bacteria,Nocardia,Mycobacterium,fish microscopy,acid-fastness",
+      "latinNames": [],
+      "version": "9f36b00ff6422b81aee64bea1ddb18d84b25752e0bd9d4c3a6c725de4c1ed7c2",
+      "sha256": "9f36b00ff6422b81aee64bea1ddb18d84b25752e0bd9d4c3a6c725de4c1ed7c2"
+    },
+    {
+      "id": "/en/fo/finerosion/",
+      "language": "en",
+      "file": "site/en/fo/finerosion/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "fins",
+        "pathology",
+        "diagnostics",
+        "bacteria"
+      ],
+      "description": "Why similarly frayed fins may have different causes: the structure of lepidotrichia, non-infectious erosion, columnaris disease, and the role of microscopy.",
+      "keywords": "fin erosion,fin rot in fish,lepidotrichia,fin rot,columnaris,Flavobacterium columnare,fish fin microscopy,fin-ray structure",
+      "latinNames": [],
+      "version": "5661d6141b9162126688b51d0909758aa149c37e7af8b166069ae9921ff9fb36",
+      "sha256": "5661d6141b9162126688b51d0909758aa149c37e7af8b166069ae9921ff9fb36"
+    },
+    {
+      "id": "/en/fo/index_desease/",
+      "language": "en",
+      "file": "site/en/fo/index_desease/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "critical thinking",
+        "treatment"
+      ],
+      "description": "An examination of FMC use in fish: mixture composition, historical treatment regimens, concentration and exposure time, parasite susceptibility, and the limits of claims about efficacy.",
+      "keywords": "FMC,formalin,malachite green,methylene blue,fish treatment,exposure time,ectoparasites",
+      "latinNames": [],
+      "version": "eea6b0ccd07944732a159baca79662685dfaab089af495591f4ed6c8fe1485aa",
+      "sha256": "eea6b0ccd07944732a159baca79662685dfaab089af495591f4ed6c8fe1485aa"
+    },
+    {
+      "id": "/en/fo/index_fish_scrab/",
+      "language": "en",
+      "file": "site/en/fo/index_fish_scrab/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnosis"
+      ],
+      "description": "Why flashing alone cannot distinguish skin irritation, gill disease, and other possible causes. Observation, interpretation, and hypothesis testing.",
+      "keywords": "flashing,rubbing,fish behavior,gill monogeneans,skin irritation,pH,fish disease diagnosis",
+      "latinNames": [],
+      "version": "707f8791803d039633d141b8d45bcea51eba92e0ba57d17e3890b08f8b292a03",
+      "sha256": "707f8791803d039633d141b8d45bcea51eba92e0ba57d17e3890b08f8b292a03"
+    },
+    {
+      "id": "/en/fo/index_granulomas/",
+      "language": "en",
+      "file": "site/en/fo/index_granulomas/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnostics"
+      ],
+      "description": "Granulomatous reactions, mycobacteriosis, and differential diagnosis: how to distinguish a morphological finding from the cause of a lesion.",
+      "keywords": "granulomas in fish,granulomatous inflammation,fish mycobacteriosis,acid-fast bacteria,necrosis,differential diagnosis",
+      "latinNames": [],
+      "version": "90160bf33e06eb7cb830469a16b2e33012d281aec32832a236941012af81f235",
+      "sha256": "90160bf33e06eb7cb830469a16b2e33012d281aec32832a236941012af81f235"
+    },
+    {
+      "id": "/en/fo/index_metod/",
+      "language": "en",
+      "file": "site/en/fo/index_metod/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnostics"
+      ],
+      "description": "Why omitting phenol does not necessarily prevent bacteria from being detected, while skipping acid decolorization changes the diagnostic question itself.",
+      "keywords": "Ziehl–Neelsen staining,phenol-free fuchsin,acid-fastness,mycobacteria in fish,fish diagnostics",
+      "latinNames": [],
+      "version": "a7eab04d2fc2ddd848eb3d0acd92917d4d8a64d9bd0b6ab78473b0ce1d7867dd",
+      "sha256": "a7eab04d2fc2ddd848eb3d0acd92917d4d8a64d9bd0b6ab78473b0ce1d7867dd"
+    },
+    {
+      "id": "/en/fo/twigs_and_sticks/",
+      "language": "en",
+      "file": "site/en/fo/twigs_and_sticks/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "microscopy",
+        "diagnostics",
+        "bacteria",
+        "fish pathology"
+      ],
+      "description": "Nocardia and Mycobacterium in fish: morphology, pathogenicity, partial acid-fastness, and antimicrobial susceptibility.",
+      "keywords": "Nocardia,Mycobacterium,actinomycetes,branching bacteria,Ziehl–Neelsen,acid-fastness,fish nocardiosis",
+      "latinNames": [],
+      "version": "ce927e46fd60f0da32919e69f86ca74c8b0821efb92217316f753666b4e2fe6b",
+      "sha256": "ce927e46fd60f0da32919e69f86ca74c8b0821efb92217316f753666b4e2fe6b"
+    },
+    {
+      "id": "/en/posts/ai_forever/",
+      "language": "en",
+      "file": "site/en/posts/ai_forever/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "evidence",
+        "scientific method",
+        "documentation",
+        "provenance",
+        "critical thinking",
+        "diagnostics",
+        "primary data",
+        "Fossa Method"
+      ],
+      "description": "Why photographs, videos, and polished explanations are no longer enough in the age of generative AI. A practical look at provenance, documentation, and trust in scientific evidence.",
+      "keywords": "artificial intelligence,generative AI,scientific evidence,evidence provenance,documentation,scientific method,primary data,reproducibility,scientific photography,scientific video,fish diagnostics,Fossa Method",
+      "latinNames": [],
+      "version": "bae9f3524d13bf2faf9d1207d77bc0b38372ab97e24e96cdcd24a360d71d40e1",
+      "sha256": "bae9f3524d13bf2faf9d1207d77bc0b38372ab97e24e96cdcd24a360d71d40e1"
+    },
+    {
+      "id": "/en/posts/aquarium-data/",
+      "language": "en",
+      "file": "site/en/posts/aquarium-data/index.html",
+      "categories": [
+        "Public aquarium operations"
+      ],
+      "tags": [
+        "database",
+        "public aquarium",
+        "automation",
+        "data analysis",
+        "statistics",
+        "animal records",
+        "fish pathology"
+      ],
+      "description": "How to use daily records to compare losses across fish shipments, assess quarantine outcomes and forecast feeding costs.",
+      "keywords": "public aquarium database,aquarium automation,animal records,electronic logbook,aquatic animal records,animal collection management,data analysis,fish mortality statistics,fish survival,water chemistry,veterinary records,treatment log,animal health monitoring,fish husbandry,aquarium keeping,fish pathology,public aquarium,zoo,Fossa Method",
+      "latinNames": [],
+      "version": "f4398cd0bba8c966a97247af9bd43812c40ddfbfb7516f44c06b275d75108bad",
+      "sha256": "f4398cd0bba8c966a97247af9bd43812c40ddfbfb7516f44c06b275d75108bad"
+    },
+    {
+      "id": "/en/posts/biotop/",
+      "language": "en",
+      "file": "site/en/posts/biotop/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "Biotope",
+        "Water Chemistry",
+        "Fishkeeping",
+        "Water Quality",
+        "Environmental Stability"
+      ],
+      "description": "Is recreating a natural biotope always beneficial for fish? Aquarium environmental stability, humic substances, acidity, water exchange and the physiological needs of animals.",
+      "keywords": "biotope aquarium,natural fishkeeping conditions,biotope replication,humic acids,humic substances,water acidity,aquarium pH,carbonate hardness,water alkalinity,aquarium stability,organic loading,water exchange,water recirculation,aquascaping,fish physiology,water quality,life support system,fish health",
+      "latinNames": [],
+      "version": "5bd5b438e25786e61c17a18622fc9a58102ea97aac44c6546a2638d0df6ba3bf",
+      "sha256": "5bd5b438e25786e61c17a18622fc9a58102ea97aac44c6546a2638d0df6ba3bf"
+    },
+    {
+      "id": "/en/posts/bubble_diagnoz/",
+      "language": "en",
+      "file": "site/en/posts/bubble_diagnoz/index.html",
+      "categories": [
+        "Guide"
+      ],
+      "tags": [
+        "necropsy",
+        "pathology",
+        "diagnostics",
+        "kidney",
+        "liver",
+        "gills",
+        "brain"
+      ],
+      "description": "Comparison of normal and pathological findings in fish necropsy: liver, kidney, gills, and brain. How to distinguish acceptable variation from signs of congestion, tissue damage, and hypoxia.",
+      "keywords": "fish necropsy,fish pathology,fish kidney,fish liver,fish gills,hyperemia,ischemia,gas bubble disease,fish diagnostics",
+      "latinNames": [],
+      "version": "e199b3ab1b52d4bff38d2bc5e366f1625da65f36910bdb60f0acef9871b1ccc9",
+      "sha256": "e199b3ab1b52d4bff38d2bc5e366f1625da65f36910bdb60f0acef9871b1ccc9"
+    },
+    {
+      "id": "/en/posts/bublle/",
+      "language": "en",
+      "file": "site/en/posts/bublle/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "bubbles",
+        "pathology",
+        "gills",
+        "diagnostics",
+        "embolism"
+      ],
+      "description": "Gas Bubble Disease in fish is not caused by air bubbles entering the gills but by dissolved gas supersaturation. This article explains the true mechanism, common misconceptions, and how to prevent the condition.",
+      "keywords": "gas bubble disease,fish,gas supersaturation,TGP,embolism,gills,bubbles,fish pathology,diagnosis,aquarium",
+      "latinNames": [],
+      "version": "25262e63e51943ba7bf4a1571bb1db978515225ab72619a5b788746acf88983c",
+      "sha256": "25262e63e51943ba7bf4a1571bb1db978515225ab72619a5b788746acf88983c"
+    },
+    {
+      "id": "/en/posts/coming/",
+      "language": "en",
+      "file": "site/en/posts/coming/index.html",
+      "categories": [
+        "Guide",
+        "Myths and Reality"
+      ],
+      "tags": [
+        "Smears",
+        "Pathology",
+        "Staining",
+        "Diagnostics",
+        "Quarantine"
+      ],
+      "description": "Quarantine as isolation, diagnosis and risk assessment. Examining fish after transport, skin scrapings, smears, gill rinses, and the grounds for treatment or preventive intervention.",
+      "keywords": "fish transport,fish disease diagnosis,fish smears,methylene blue staining,fish microbiota,bacteria in smears,Cryptocaryon,fish infections,methylene blue,malachite green,Ziehl–Neelsen staining,fish after transport,fish quarantine,microscopic examination of fish,aquatic organisms,aquarium veterinary medicine",
+      "latinNames": [],
+      "version": "88739625317ac098b29d5a2acfc40ff30272fd145c709b520d8629cf333a89ad",
+      "sha256": "88739625317ac098b29d5a2acfc40ff30272fd145c709b520d8629cf333a89ad"
+    },
+    {
+      "id": "/en/posts/crypt/",
+      "language": "en",
+      "file": "site/en/posts/crypt/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "Cryptocaryon",
+        "parasite",
+        "gills",
+        "diagnostics",
+        "white spots"
+      ],
+      "description": "Cryptocaryon irritans. is a ciliated protozoan parasite, often visible to the naked eye. Tangs, butterflyfish, and boxfish are particularly susceptible and typically among the first to become infected. The free-swimming infectious stage — theront — most often attaches to gills and fins. That’s why these areas should always be examined first",
+      "keywords": "Crypt,marine ich,Cryptocaryon",
+      "latinNames": [],
+      "version": "9382cb4e19eabe4719c29e7448d763961cb2d719d2fbb12a43bc59ca92d57730",
+      "sha256": "9382cb4e19eabe4719c29e7448d763961cb2d719d2fbb12a43bc59ca92d57730"
+    },
+    {
+      "id": "/en/posts/crypto/",
+      "language": "en",
+      "file": "site/en/posts/crypto/index.html",
+      "categories": [
+        "Guides"
+      ],
+      "tags": [
+        "fungi",
+        "mycology",
+        "fish pathology",
+        "microscopy"
+      ],
+      "description": "Round structures with a distinct halo, morphologically resembling cryptococci. Morphological analysis and limitations of interpretation.",
+      "keywords": "marine biology,aquarium,fish,parasites",
+      "latinNames": [],
+      "version": "03d68dcfa16ffbdf9ccb7fc59cb39be30e2e2fbe7ef0b619846cd5fe83560d6f",
+      "sha256": "03d68dcfa16ffbdf9ccb7fc59cb39be30e2e2fbe7ef0b619846cd5fe83560d6f"
+    },
+    {
+      "id": "/en/posts/cryptocaryon-control/",
+      "language": "en",
+      "file": "site/en/posts/cryptocaryon-control/index.html",
+      "categories": [
+        "Guide"
+      ],
+      "tags": [
+        "Cryptocaryon",
+        "cryptocaryonosis",
+        "fish treatment",
+        "parasites",
+        "marine fish"
+      ],
+      "description": "A practical analysis of cryptocaryonosis treatment in marine fish: why killing the parasite should not become more important than the condition of the fish itself, how to reduce the parasite burden quickly, and how to limit reinfection.",
+      "keywords": "cryptocaryonosis,Cryptocaryon irritans,cryptocaryonosis treatment,marine white spot disease,marine ich,trophont,tomont,theront,freshwater bath,mechanical parasite removal,marine fish treatment,marine fish parasites",
+      "latinNames": [],
+      "version": "f8cd5485d2acbd534744dee0d34b07f96af5fadee64b515778d57b40c6c75616",
+      "sha256": "f8cd5485d2acbd534744dee0d34b07f96af5fadee64b515778d57b40c6c75616"
+    },
+    {
+      "id": "/en/posts/elephantfly/",
+      "language": "en",
+      "file": "site/en/posts/elephantfly/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "scientific method",
+        "critical thinking",
+        "evidence",
+        "documentation",
+        "diagnostics",
+        "photography",
+        "video",
+        "Fossa Method"
+      ],
+      "description": "Why science requires more than an elegant hypothesis. The role of photographs, videos, specimens, and primary data in building and verifying scientific conclusions.",
+      "keywords": "scientific method,evidence,hypothesis,reproducibility,scientific photography,scientific video,documentation,scientific thinking,fish diagnostics,Fossa Method",
+      "latinNames": [],
+      "version": "2044d9955546558419caf076acdf5645b17a36743b5f16f2cd15a0318d6659b6",
+      "sha256": "2044d9955546558419caf076acdf5645b17a36743b5f16f2cd15a0318d6659b6"
+    },
+    {
+      "id": "/en/posts/finerosion/",
+      "language": "en",
+      "file": "site/en/posts/finerosion/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "fins",
+        "pathology",
+        "diagnosis",
+        "bacteria",
+        "aquarium"
+      ],
+      "description": "Fin damage in fish is not always caused by bacterial infection. Lepidotrichial structure, noninfectious fin erosion, columnaris disease, and the limits of diagnosis.",
+      "keywords": "fin rot,fin rot in fish,fin rot treatment,fin damage in fish,frayed fins in fish,fin erosion,columnaris,Flavobacterium columnare,fish fin rot,fish diseases",
+      "latinNames": [],
+      "version": "ec8375417339585223629ba3598323c6ba472648b9c0b04103a279e1a1e69842",
+      "sha256": "ec8375417339585223629ba3598323c6ba472648b9c0b04103a279e1a1e69842"
+    },
+    {
+      "id": "/en/posts/fish-autopsy-myth/",
+      "language": "en",
+      "file": "site/en/posts/fish-autopsy-myth/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "necropsy",
+        "pathology",
+        "parasites",
+        "diagnostics"
+      ],
+      "description": "Debunking the myth: why you can examine a fish hours after death—not just in the first 30 minutes.",
+      "keywords": "fish necropsy,fish autopsy,ichthyopathology,postmortem changes,fish parasites,fish diagnostics,aquarium myths,fish pathology,fish necropsy",
+      "latinNames": [],
+      "version": "f55af8bb316ca8f12404ead590a9d59665732e9029df857e793b5b96b6b06545",
+      "sha256": "f55af8bb316ca8f12404ead590a9d59665732e9029df857e793b5b96b6b06545"
+    },
+    {
+      "id": "/en/posts/fossa-method/",
+      "language": "en",
+      "file": "site/en/posts/fossa-method/index.html",
+      "categories": [
+        "Guide"
+      ],
+      "tags": [
+        "thinking",
+        "scientific method",
+        "systems thinking",
+        "diagnostics",
+        "research"
+      ],
+      "description": "Observation, constraints, models, understanding, and the search for mechanisms. A collection of principles that gradually emerged from diagnostics, research, and everyday problem-solving.",
+      "keywords": "Fossa Method,systems thinking,scientific method,critical thinking,research,observation,diagnostics,problem solving,understanding mechanisms",
+      "latinNames": [],
+      "version": "f5f5817e083a042dbc695da481f3448e110c21a1a264492b38e2abc8f077207b",
+      "sha256": "f5f5817e083a042dbc695da481f3448e110c21a1a264492b38e2abc8f077207b"
+    },
+    {
+      "id": "/en/posts/fungi/",
+      "language": "en",
+      "file": "site/en/posts/fungi/index.html",
+      "categories": [
+        "Guides"
+      ],
+      "tags": [
+        "fungi",
+        "mycology",
+        "fish pathology",
+        "microscopy",
+        "diagnostics"
+      ],
+      "description": "Fungal structures in fish may represent either surface colonization or an invasive process. This article discusses morphological features, localization, and diagnostic interpretation.",
+      "keywords": "marine biology,aquarium,fish,parasites",
+      "latinNames": [],
+      "version": "edf8238cea3f9f2fb1394a563879a1f5de936e883922c9db93106bc221a9e147",
+      "sha256": "edf8238cea3f9f2fb1394a563879a1f5de936e883922c9db93106bc221a9e147"
+    },
+    {
+      "id": "/en/posts/goussia/",
+      "language": "en",
+      "file": "site/en/posts/goussia/index.html",
+      "categories": [
+        "Guides"
+      ],
+      "tags": [
+        "Coccidia",
+        "Parasites",
+        "Microscopy",
+        "Diagnostics"
+      ],
+      "description": "Coccidia of the genus Goussia in fish. Morphology of oocysts, sporocysts, and sporozoites, with diagnostic interpretation of microscopic findings.",
+      "keywords": "fish coccidia,Goussia,fish eimeria,fish microscopy,fish pathology,oocysts,sporocysts,sporozoites",
+      "latinNames": [],
+      "version": "5e368d225659e20833c36f2652a3d22ea48e916082d8fce6b28891fa7f5d5e88",
+      "sha256": "5e368d225659e20833c36f2652a3d22ea48e916082d8fce6b28891fa7f5d5e88"
+    },
+    {
+      "id": "/en/posts/health-is-not-sterility/",
+      "language": "en",
+      "file": "site/en/posts/health-is-not-sterility/index.html",
+      "categories": [
+        "Myths and reality"
+      ],
+      "tags": [
+        "health",
+        "immunity",
+        "parasites",
+        "fish treatment",
+        "evolution",
+        "aquarium systems"
+      ],
+      "description": "Why the presence of microorganisms and parasites does not always mean disease, why immunity does not have to eliminate them completely, and why the use of medications requires an assessment of the animal, the environment, and the consequences of intervention.",
+      "keywords": "animal health,sterility,fish immunity,fish parasites,carrier state,clinical signs,fish treatment,medications,aquarium systems,evolution of parasitism,Cryptocaryon irritans",
+      "latinNames": [],
+      "version": "9c08f48e4096a58075be6bc2fe730869dc5e1133b037967ca4c262352242d58b",
+      "sha256": "9c08f48e4096a58075be6bc2fe730869dc5e1133b037967ca4c262352242d58b"
+    },
+    {
+      "id": "/en/posts/hexa/",
+      "language": "en",
+      "file": "site/en/posts/hexa/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "ichthyopathology",
+        "fish parasitology",
+        "intestinal diseases",
+        "diagnostics",
+        "aquarium myths"
+      ],
+      "description": "Why hexamitids are not a normal component of fish intestinal microflora, where the myth of 'internal parasites' comes from, and how intestinal pathology actually develops.",
+      "keywords": "hexamitosis,hexamita,intestinal parasites of fish,internal parasites,fish wasting,white feces,fish diagnostics,ichthyopathology,fish parasites",
+      "latinNames": [],
+      "version": "35751184e816e432787e5e730d3f5b7127c9a5e8eec34593be2f235a6bdb9d44",
+      "sha256": "35751184e816e432787e5e730d3f5b7127c9a5e8eec34593be2f235a6bdb9d44"
+    },
+    {
+      "id": "/en/posts/histoplasma-like/",
+      "language": "en",
+      "file": "site/en/posts/histoplasma-like/index.html",
+      "categories": [
+        "Guides"
+      ],
+      "tags": [
+        "Granulomas",
+        "Mycology",
+        "Diagnostics",
+        "Microscopy"
+      ],
+      "description": "Granulomas in fish kidneys and spleen with negative results for mycobacteria. Detection of intracellular yeast-like organisms and differential interpretation.",
+      "keywords": "fish granulomas,fish pathology,histoplasma,histoplasma-like,mycobacteriosis,differential diagnosis,fish microscopy",
+      "latinNames": [],
+      "version": "a51f9e872cf578db37d5f7f0fe237b21f38a7affabb1b1589af711ccef24117d",
+      "sha256": "a51f9e872cf578db37d5f7f0fe237b21f38a7affabb1b1589af711ccef24117d"
+    },
+    {
+      "id": "/en/posts/ichthyophthirius/",
+      "language": "en",
+      "file": "site/en/posts/ichthyophthirius/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "Ichthyophthirius",
+        "Parasite",
+        "Gills",
+        "Diagnostics",
+        "White spots"
+      ],
+      "description": "A science-based analysis of Ichthyophthirius multifiliis: life cycle, cyst terminology, the myth of parasite ubiquity, and real mechanisms of transmission.",
+      "keywords": "Ichthyophthirius,ichthyophthiriosis,white spot disease,tomont,theront,trophont,cyst,fish parasites,fish diagnostics,Ichthyophthirius multifiliis,aquarium disease",
+      "latinNames": [],
+      "version": "ea5d3fc0d4910482280a59697bf41a35ee1d877ee9bd1ef9ea3028ff80926717",
+      "sha256": "ea5d3fc0d4910482280a59697bf41a35ee1d877ee9bd1ef9ea3028ff80926717"
+    },
+    {
+      "id": "/en/posts/index_desease/",
+      "language": "en",
+      "file": "site/en/posts/index_desease/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "treatment"
+      ],
+      "description": "Why a familiar treatment protocol does not automatically become evidence-based therapy. Using FMC as an example, we examine how concentration, exposure time, the suspected pathogen, and the condition of the fish determine whether a treatment makes sense.",
+      "keywords": "FMC,formalin,malachite green,methylene blue,fish treatment,exposure time",
+      "latinNames": [],
+      "version": "ac8206b69b18d3aad88de6ae164963aae34efa546f8fbae8ffb0b88b7dac60b9",
+      "sha256": "ac8206b69b18d3aad88de6ae164963aae34efa546f8fbae8ffb0b88b7dac60b9"
+    },
+    {
+      "id": "/en/posts/index_fish_scrab/",
+      "language": "en",
+      "file": "site/en/posts/index_fish_scrab/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnostics"
+      ],
+      "description": "A fish rubs against the substrate — but is it really “itching,” let alone “scratching its gills”? We examine where observation ends and interpretation of behavior begins.",
+      "keywords": "flashing,fish scratching,fish behavior,fish parasites,gills,diagnostics",
+      "latinNames": [],
+      "version": "56f12cdbc04e7a1d0991c386d42aad1c3a1ea9330f0bc01abfa1d3bd40502c36",
+      "sha256": "56f12cdbc04e7a1d0991c386d42aad1c3a1ea9330f0bc01abfa1d3bd40502c36"
+    },
+    {
+      "id": "/en/posts/index_granulomas/",
+      "language": "en",
+      "file": "site/en/posts/index_granulomas/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnosis"
+      ],
+      "description": "Granulomas, necrosis, and mycobacteriosis in fish: why similar morphological findings do not imply the same etiology and cannot, on their own, establish a diagnosis.",
+      "keywords": "granulomas in fish,fish mycobacteriosis,differential diagnosis,fish pathology,granulomatous inflammation,necrosis",
+      "latinNames": [],
+      "version": "273c39f659b4a499d0003b1e088c4f97227d3b5251911e7f37da465f4c8e1b01",
+      "sha256": "273c39f659b4a499d0003b1e088c4f97227d3b5251911e7f37da465f4c8e1b01"
+    },
+    {
+      "id": "/en/posts/index_metod/",
+      "language": "en",
+      "file": "site/en/posts/index_metod/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "reasoning",
+        "diagnostics"
+      ],
+      "description": "What can staining reveal when the classical Ziehl–Neelsen method cannot be performed in full? We examine the roles of phenol, heating and acid decolorization, and learn to distinguish observations from what the method actually demonstrates.",
+      "keywords": "Ziehl–Neelsen,mycobacteria,nocardia,Nocardia,carbol fuchsin,acid-fastness,bacterial staining,fish pathology",
+      "latinNames": [],
+      "version": "35e44f5a17f7e6db9ab60e357f09ef4e780b03ab55c9d94f7dc3fab0c845b928",
+      "sha256": "35e44f5a17f7e6db9ab60e357f09ef4e780b03ab55c9d94f7dc3fab0c845b928"
+    },
+    {
+      "id": "/en/posts/intracellular/",
+      "language": "en",
+      "file": "site/en/posts/intracellular/index.html",
+      "categories": [
+        "Guides"
+      ],
+      "tags": [
+        "granulomas",
+        "pathology",
+        "microscopy",
+        "fungi",
+        "coccidia",
+        "cryptosporidium"
+      ],
+      "description": "A collection of real observations: intracellular yeast-like organisms, coccidia, cryptosporidia, and fungal structures in fish.",
+      "keywords": "fish granulomas,mycobacteriosis,coccidia,cryptosporidium,fish fungi,fish microscopy",
+      "latinNames": [],
+      "version": "4ec5ea069e2174faab20042a4d0ddb1b2eda4485815c586feb353c8b76379182",
+      "sha256": "4ec5ea069e2174faab20042a4d0ddb1b2eda4485815c586feb353c8b76379182"
+    },
+    {
+      "id": "/en/posts/medicines_poisons/",
+      "language": "en",
+      "file": "site/en/posts/medicines_poisons/index.html",
+      "categories": [
+        "Avers-Revers"
+      ],
+      "tags": [
+        "treatment",
+        "dyes",
+        "formalin",
+        "dosages",
+        "fish health"
+      ],
+      "description": "Aquarium medications: remedy or threat? Pros and cons of antibiotics, formalin, methylene blue, malachite green, and the FMC mixture.",
+      "keywords": "fish medications,aquarium treatment,antibiotics,formalin,malachite green,methylene blue,fish diseases,ichthyopathology,parasites,toxicity,fish health,FMC,aquaculture,aquarium",
+      "latinNames": [],
+      "version": "d818d1623c51337836c06f04cd343aa900e36957482ebe0c3bd52d7927a6dd0b",
+      "sha256": "d818d1623c51337836c06f04cd343aa900e36957482ebe0c3bd52d7927a6dd0b"
+    },
+    {
+      "id": "/en/posts/operation/",
+      "language": "en",
+      "file": "site/en/posts/operation/index.html",
+      "categories": [
+        "Guide"
+      ],
+      "tags": [
+        "Surgery",
+        "Anesthesia",
+        "Operating Table",
+        "Incision",
+        "Sutures",
+        "Fish Care"
+      ],
+      "description": "A Guide on performing surgical procedures on fish.",
+      "keywords": "fish,aquatic animals,surgery,anesthesia,incision,sutures,animal care,ichthyopathology,aquarium fish",
+      "latinNames": [],
+      "version": "eb2ad8d71c30932465206294107945c04714d22c04e54912fe46e0d2c2bd0887",
+      "sha256": "eb2ad8d71c30932465206294107945c04714d22c04e54912fe46e0d2c2bd0887"
+    },
+    {
+      "id": "/en/posts/rules/",
+      "language": "en",
+      "file": "site/en/posts/rules/index.html",
+      "categories": [
+        "Guide"
+      ],
+      "tags": [
+        "aquarium",
+        "fish diseases",
+        "mortality",
+        "diagnostics"
+      ],
+      "description": "Basic guidelines for diagnosing and caring for aquarium fish: what to do in case of mortality, how to interpret appetite, and when to treat bacterial infections.",
+      "keywords": "aquarium fish,fish diseases,treatment,pathology,aquarium care",
+      "latinNames": [],
+      "version": "dd7e90e542899644293f6ee4a7d34a4383b0a79df79f18fd796e92cba2912df1",
+      "sha256": "dd7e90e542899644293f6ee4a7d34a4383b0a79df79f18fd796e92cba2912df1"
+    },
+    {
+      "id": "/en/posts/science/",
+      "language": "en",
+      "file": "site/en/posts/science/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "method",
+        "thinking",
+        "diagnostics"
+      ],
+      "description": "How knowledge is formed, why confidence often outpaces understanding, and how the scientific method helps distinguish observation from interpretation.",
+      "keywords": "scientific method,fish diagnostics,thinking,observation,bias,interpretation",
+      "latinNames": [],
+      "version": "4dcb8dbc0bf5f4f0029a94d63e43230662ca4a5919b674972da8b6ebb225d975",
+      "sha256": "4dcb8dbc0bf5f4f0029a94d63e43230662ca4a5919b674972da8b6ebb225d975"
+    },
+    {
+      "id": "/en/posts/size/",
+      "language": "en",
+      "file": "site/en/posts/size/index.html",
+      "categories": [
+        "Guide"
+      ],
+      "tags": [
+        "fish medicine",
+        "diagnostics",
+        "fish pathology",
+        "aquatic health",
+        "aquaculture"
+      ],
+      "description": "Debunking the myth that diagnostic procedures kill fish. Non-lethal examination techniques, compensatory physiology, and why mortality sometimes follows handling.",
+      "keywords": "fish pathology,non lethal sampling,fish diagnostics,fish examination,fish handling stress,aquatic veterinary medicine",
+      "latinNames": [],
+      "version": "1006274eb93f73643d27c3d4f85bb906ebb34a0c5624ed14359ae669ae7dfa9f",
+      "sha256": "1006274eb93f73643d27c3d4f85bb906ebb34a0c5624ed14359ae669ae7dfa9f"
+    },
+    {
+      "id": "/en/posts/smear/",
+      "language": "en",
+      "file": "site/en/posts/smear/index.html",
+      "categories": [
+        "Guide"
+      ],
+      "tags": [
+        "microbiology",
+        "dyes",
+        "culturing",
+        "diagnostics",
+        "staining"
+      ],
+      "description": "A reflection on why smear microscopy often matters more than bacterial culture in fish pathology. Real cases, logic, and the danger of trusting paperwork over tissue.",
+      "keywords": "smear,fish diagnostics,bacterial culture,microscopy,aquarium medicine,pathology,case studies",
+      "latinNames": [],
+      "version": "2d87431acabd4ec82efaa4bbd84a51e54461548c05987a826c0a42edc05461f1",
+      "sha256": "2d87431acabd4ec82efaa4bbd84a51e54461548c05987a826c0a42edc05461f1"
+    },
+    {
+      "id": "/en/posts/stress/",
+      "language": "en",
+      "file": "site/en/posts/stress/index.html",
+      "categories": [
+        "Myths and Reality"
+      ],
+      "tags": [
+        "Stress",
+        "Physiology",
+        "Immunity",
+        "Diagnostics"
+      ],
+      "description": "Stress is a natural physiological response, not a universal explanation for disease in fish. The roles of adrenaline and cortisol, their effects on immunity, and the diagnostic value of the term.",
+      "keywords": "stress in fish,aquarium fish,cortisol,adrenaline,fish immunity,stress response,homeostasis,adaptation,ichthyopathology,fish disease diagnosis,Fossa Method",
+      "latinNames": [],
+      "version": "4e0b01416c806826db8e7aac8519c8430fb04694c6ada7782881a9aa561dadab",
+      "sha256": "4e0b01416c806826db8e7aac8519c8430fb04694c6ada7782881a9aa561dadab"
+    },
+    {
+      "id": "/en/posts/twigs_and_sticks/",
+      "language": "en",
+      "file": "site/en/posts/twigs_and_sticks/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "microscopy",
+        "diagnostics",
+        "bacteria",
+        "fish pathology"
+      ],
+      "description": "Nocardia and Mycobacterium in fish: comparing morphology, acid-fastness, pathogenicity, and antibiotic resistance, and understanding the limits of diagnosis.",
+      "keywords": "Nocardia,Mycobacterium,actinomycetes,fish nocardiosis,fish mycobacteriosis,acid-fastness,pathogenicity,antibiotic resistance,granulomas",
+      "latinNames": [],
+      "version": "b72b580700df504913cfb68e35ed2e1650fb7cc0414bbd2f585e234de4eda2e2",
+      "sha256": "b72b580700df504913cfb68e35ed2e1650fb7cc0414bbd2f585e234de4eda2e2"
+    },
+    {
+      "id": "/ru/f/biotop/",
+      "language": "ru",
+      "file": "site/ru/f/biotop/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "биотоп",
+        "гидрохимия",
+        "содержание рыб",
+        "качество воды",
+        "устойчивость среды"
+      ],
+      "description": "Нужно ли создавать в аквариуме условия, как в природе? Разбираемся, что действительно необходимо рыбам для здоровой и долгой жизни.",
+      "keywords": "биотопный аквариум,природные условия содержания рыб,биотоп,гуминовые кислоты,кислотность воды,pH аквариума,биологическое равновесие,качество воды,водообмен,подмена воды,аквариумный грунт,акваскейп,содержание рыб,здоровье рыб",
+      "latinNames": [],
+      "version": "9797ebf35ad218d899e96af755d92c0811d3d0c30eb1d0ec69cced8fcc73fb84",
+      "sha256": "9797ebf35ad218d899e96af755d92c0811d3d0c30eb1d0ec69cced8fcc73fb84"
+    },
+    {
+      "id": "/ru/f/finerosion/",
+      "language": "ru",
+      "file": "site/ru/f/finerosion/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "плавники",
+        "диагностика",
+        "аквариум",
+        "мышление"
+      ],
+      "description": "У рыбы разрушаются плавники — значит, бактериальная гниль? Наглядный опыт с плавниковым лучом и история о том, почему внешний вид ещё не объясняет причину.",
+      "keywords": "рваные плавники у рыбы,плавниковая гниль,разрушение плавников,эрозия плавников,бактерии у рыб,аквариумные рыбы",
+      "latinNames": [],
+      "version": "fc9a37ca8dfa9971e536b5b0b86dc3111bc8cdbb8fe4effe06c191e9afbe8d57",
+      "sha256": "fc9a37ca8dfa9971e536b5b0b86dc3111bc8cdbb8fe4effe06c191e9afbe8d57"
+    },
+    {
+      "id": "/ru/f/index_desease/",
+      "language": "ru",
+      "file": "site/ru/f/index_desease/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "лечение"
+      ],
+      "description": "Почему десять минут в лечебной ванне ещё не означают, что рыба выздоровела. Простая история о FMC, паразитах и привычке лечить по шаблону.",
+      "keywords": "FMC,лечение аквариумных рыб,лечебная ванна,паразиты рыб,формалин,диагностика",
+      "latinNames": [],
+      "version": "dbbf9dcb9c0ce0d00d83125cea8ad4bfcce39cfaf6add28f664b41de2eab9b64",
+      "sha256": "dbbf9dcb9c0ce0d00d83125cea8ad4bfcce39cfaf6add28f664b41de2eab9b64"
+    },
+    {
+      "id": "/ru/f/index_fish_scrab/",
+      "language": "ru",
+      "file": "site/ru/f/index_fish_scrab/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "Рыба трётся о камни — значит, у неё паразиты? Почему по одному движению нельзя определить, что происходит с кожей и жабрами.",
+      "keywords": "рыбка чешется,рыба трётся о камни,поведение рыб,паразиты рыб,жабры,диагностика",
+      "latinNames": [],
+      "version": "6e60fb678184da600683cb4148dde15b1047a1cdd417c8e4e8d178276a5dcf19",
+      "sha256": "6e60fb678184da600683cb4148dde15b1047a1cdd417c8e4e8d178276a5dcf19"
+    },
+    {
+      "id": "/ru/f/index_granulomas/",
+      "language": "ru",
+      "file": "site/ru/f/index_granulomas/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "На двух селезёнках рыб видны похожие белые узелки. Почему по внешнему виду нельзя решить, что причина — микобактерии.",
+      "keywords": "гранулёмы у рыб,белые узелки у рыб,рыбий туберкулёз,микобактериоз,диагностика рыб",
+      "latinNames": [],
+      "version": "7b91858aa29ff8f8fcee9df6dddd0b816312122699a4e622edec01d8c89bbca5",
+      "sha256": "7b91858aa29ff8f8fcee9df6dddd0b816312122699a4e622edec01d8c89bbca5"
+    },
+    {
+      "id": "/ru/f/index_metod/",
+      "language": "ru",
+      "file": "site/ru/f/index_metod/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "История о том, как три варианта окраски одной селезёнки скалярии помогли увидеть бактерии — и почему увидеть их ещё не значит поставить диагноз.",
+      "keywords": "микроскопия рыб,окраска бактерий,фуксин,скалярия,диагностика рыб",
+      "latinNames": [],
+      "version": "e69fe4212a6550ebb4e9c4e266bc3aa998c501528ae3155af4e768cbcdf0655e",
+      "sha256": "e69fe4212a6550ebb4e9c4e266bc3aa998c501528ae3155af4e768cbcdf0655e"
+    },
+    {
+      "id": "/ru/f/stress/",
+      "language": "ru",
+      "file": "site/ru/f/stress/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "Стресс",
+        "Физиология",
+        "Иммунитет",
+        "Диагностика"
+      ],
+      "description": "Стресс — естественная физиологическая реакция организма, а не универсальное объяснение заболеваний рыб. Роль адреналина и кортизола, влияние на иммунитет и диагностическая ценность термина.",
+      "keywords": "стресс у рыб,аквариумные рыбы,кортизол,адреналин,иммунитет рыб,стрессовая реакция,гомеостаз,адаптация,ихтиопатология,диагностика заболеваний рыб,Fossa Method",
+      "latinNames": [],
+      "version": "6d138b7e884abc9c209b4bb6d65042988132256c1f3fb69a60395d5d731b3932",
+      "sha256": "6d138b7e884abc9c209b4bb6d65042988132256c1f3fb69a60395d5d731b3932"
+    },
+    {
+      "id": "/ru/f/twigs_and_sticks/",
+      "language": "ru",
+      "file": "site/ru/f/twigs_and_sticks/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "микроскопия",
+        "диагностика",
+        "бактерии"
+      ],
+      "description": "Красные палочки в препарате рыбы: почему это не обязательно микобактерии, чем опасен нокардиоз и почему окраска не заменяет подбор лечения.",
+      "keywords": "палочковидные бактерии,Nocardia,Mycobacterium,микроскопия рыб,кислотоустойчивость",
+      "latinNames": [],
+      "version": "4dd350d6cb5050ee51bbd4ab3403bbcf9f6bf511b719b87a9353f8b70b377ee9",
+      "sha256": "4dd350d6cb5050ee51bbd4ab3403bbcf9f6bf511b719b87a9353f8b70b377ee9"
+    },
+    {
+      "id": "/ru/fo/finerosion/",
+      "language": "ru",
+      "file": "site/ru/fo/finerosion/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "плавники",
+        "патология",
+        "диагностика",
+        "бактерии"
+      ],
+      "description": "Почему одинаково обтрёпанные плавники могут иметь разные причины: строение лепидотрихий, неинфекционная эрозия, колумнариоз и роль микроскопии.",
+      "keywords": "эрозия плавников,плавниковая гниль у рыб,лепидотрихии,fin erosion,fin rot,колумнариоз,Flavobacterium columnare,микроскопия плавников",
+      "latinNames": [],
+      "version": "e5e85a7ad375bd5b8a8167c0fe883dbc15e598676fbe04d08f47c7bba68f9ae2",
+      "sha256": "e5e85a7ad375bd5b8a8167c0fe883dbc15e598676fbe04d08f47c7bba68f9ae2"
+    },
+    {
+      "id": "/ru/fo/index_desease/",
+      "language": "ru",
+      "file": "site/ru/fo/index_desease/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "лечение"
+      ],
+      "description": "Разбор применения FMC у рыб: состав смеси, исторические режимы, концентрация и экспозиция, чувствительность паразита и границы выводов об эффективности.",
+      "keywords": "FMC,формалин,малахитовый зелёный,метиленовый синий,лечение рыб,экспозиция,эктопаразиты",
+      "latinNames": [],
+      "version": "78ffe26002ff336f6fcb0a6470525b90f964e75cd59402d2245c5fc895ec8c86",
+      "sha256": "78ffe26002ff336f6fcb0a6470525b90f964e75cd59402d2245c5fc895ec8c86"
+    },
+    {
+      "id": "/ru/fo/index_fish_scrab/",
+      "language": "ru",
+      "file": "site/ru/fo/index_fish_scrab/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "Почему flashing не позволяет сам по себе различить раздражение кожи, поражение жабр и другие причины. Наблюдение, интерпретация и проверка гипотезы.",
+      "keywords": "flashing,rubbing,поведение рыб,жаберные моногенеи,раздражение кожи,pH,диагностика рыб",
+      "latinNames": [],
+      "version": "12160e2b3606f1c378bcaf68ec31a75f99cc5467c9858ac67097b9d687cea981",
+      "sha256": "12160e2b3606f1c378bcaf68ec31a75f99cc5467c9858ac67097b9d687cea981"
+    },
+    {
+      "id": "/ru/fo/index_granulomas/",
+      "language": "ru",
+      "file": "site/ru/fo/index_granulomas/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "Гранулёматозная реакция, микобактериоз и дифференциальная диагностика: как отделить морфологическую находку от причины поражения.",
+      "keywords": "гранулёмы у рыб,гранулематозное воспаление,микобактериоз рыб,кислотоустойчивые бактерии,некроз,дифференциальная диагностика",
+      "latinNames": [],
+      "version": "2e64959fec556f151b8178f70c5ca96413fda4a0f94354eabda6b0ca89deb163",
+      "sha256": "2e64959fec556f151b8178f70c5ca96413fda4a0f94354eabda6b0ca89deb163"
+    },
+    {
+      "id": "/ru/fo/index_metod/",
+      "language": "ru",
+      "file": "site/ru/fo/index_metod/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "Почему исключение фенола не обязательно мешает выявлению бактерий, а отказ от кислотного обесцвечивания меняет сам диагностический вопрос.",
+      "keywords": "окраска по Цилю–Нильсену,фуксин без фенола,кислотоустойчивость,микобактерии рыб,диагностика",
+      "latinNames": [],
+      "version": "d31f3e2d49928144a5ba46b5dcf5bf7ff53c1c39e34c5a98616339edefd521bd",
+      "sha256": "d31f3e2d49928144a5ba46b5dcf5bf7ff53c1c39e34c5a98616339edefd521bd"
+    },
+    {
+      "id": "/ru/fo/twigs_and_sticks/",
+      "language": "ru",
+      "file": "site/ru/fo/twigs_and_sticks/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "микроскопия",
+        "диагностика",
+        "бактерии",
+        "ихтиопатология"
+      ],
+      "description": "Сравнение Nocardia и Mycobacterium у рыб: морфология, патогенность, частичная кислотоустойчивость и лекарственная чувствительность.",
+      "keywords": "Nocardia,Mycobacterium,актиномицеты,ветвящиеся бактерии,Циль–Нильсен,кислотоустойчивость,нокардиоз рыб",
+      "latinNames": [],
+      "version": "f4d53662e7b095b8995ef0aee9880ae9d500e3b1772aba4fd271476a5b00c2dc",
+      "sha256": "f4d53662e7b095b8995ef0aee9880ae9d500e3b1772aba4fd271476a5b00c2dc"
+    },
+    {
+      "id": "/ru/posts/ai_forever/",
+      "language": "ru",
+      "file": "site/ru/posts/ai_forever/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "искусственный интеллект",
+        "доказательства",
+        "научный метод",
+        "документация",
+        "критическое мышление",
+        "первичные данные",
+        "Fossa Method"
+      ],
+      "description": "Почему в эпоху искусственного интеллекта уже недостаточно фотографии, видео и убедительного текста. О происхождении данных, проверяемости наблюдений и новой цене доверия.",
+      "keywords": "искусственный интеллект,генеративный ИИ,доказательная база,научные доказательства,проверка данных,происхождение данных,достоверность фотографии,достоверность видео,научный метод,первичные данные,документирование наблюдений,критическое мышление,Fossa Method",
+      "latinNames": [],
+      "version": "f451478b51e794c13f65e33c5bc6e5b0bcea58569e1d8513f46d38bdb440b9fd",
+      "sha256": "f451478b51e794c13f65e33c5bc6e5b0bcea58569e1d8513f46d38bdb440b9fd"
+    },
+    {
+      "id": "/ru/posts/aquarium-data/",
+      "language": "ru",
+      "file": "site/ru/posts/aquarium-data/index.html",
+      "categories": [
+        "Организация работы океанариума"
+      ],
+      "tags": [
+        "база данных",
+        "океанариум",
+        "автоматизация",
+        "анализ данных",
+        "статистика",
+        "учёт животных",
+        "ихтиопатология"
+      ],
+      "description": "Как сопоставить потери в разных поставках, проверить результаты карантина и заранее рассчитать расходы на кормление рыб по записям рабочих журналов.",
+      "keywords": "база данных океанариума,автоматизация океанариума,учёт животных,электронный журнал,учёт гидробионтов,управление коллекцией животных,анализ данных,статистика смертности рыб,выживаемость рыб,гидрохимия,ветеринарный учёт,журнал лечения,мониторинг состояния животных,содержание рыб,аквариумистика,ихтиопатология,океанариум,зоопарк,Fossa Method",
+      "latinNames": [],
+      "version": "15ee71a8c857775523bf77a80b040c6327eb5a2373cde3c953a22527831494f0",
+      "sha256": "15ee71a8c857775523bf77a80b040c6327eb5a2373cde3c953a22527831494f0"
+    },
+    {
+      "id": "/ru/posts/biotop/",
+      "language": "ru",
+      "file": "site/ru/posts/biotop/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "биотоп",
+        "гидрохимия",
+        "содержание рыб",
+        "качество воды",
+        "устойчивость среды"
+      ],
+      "description": "Всегда ли воспроизведение природного биотопа полезно для рыб? Устойчивость аквариумной среды, гуминовые вещества, кислотность, водообмен и физиологические потребности животных.",
+      "keywords": "биотопный аквариум,природные условия содержания рыб,имитация биотопа,гуминовые кислоты,гуминовые вещества,кислотность воды,pH аквариума,карбонатная жёсткость,щёлочность воды,устойчивость аквариума,органическая нагрузка,водообмен,рециркуляция воды,акваскейп,физиология рыб,качество воды,система жизнеобеспечения,здоровье рыб",
+      "latinNames": [],
+      "version": "a1f65e4ea3b6b36aae68d0806871eed809be604c7f45fbc9d9c7ef1c0cb12b79",
+      "sha256": "a1f65e4ea3b6b36aae68d0806871eed809be604c7f45fbc9d9c7ef1c0cb12b79"
+    },
+    {
+      "id": "/ru/posts/bubble_diagnoz/",
+      "language": "ru",
+      "file": "site/ru/posts/bubble_diagnoz/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "вскрытие",
+        "патология",
+        "диагностика",
+        "почки",
+        "печень",
+        "жабры",
+        "мозг"
+      ],
+      "description": "Сравнение нормы и патологии при вскрытии рыб: печень, почки, жабры и головной мозг. Как отличать допустимые варианты от признаков застоя, деструкции и гипоксии.",
+      "keywords": "вскрытие рыб,патология рыб,почки рыб,печень рыб,жабры рыб,гиперемия,ишемия,газопузырьковая болезнь,диагностика рыб",
+      "latinNames": [],
+      "version": "be5485afcf6d118b4a6dc17685283345a6cac17383c62bc43e69fd5e26c83044",
+      "sha256": "be5485afcf6d118b4a6dc17685283345a6cac17383c62bc43e69fd5e26c83044"
+    },
+    {
+      "id": "/ru/posts/bublle/",
+      "language": "ru",
+      "file": "site/ru/posts/bublle/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "пузырьки",
+        "патология",
+        "жабры",
+        "диагностика",
+        "эмболия"
+      ],
+      "description": "Газопузырьковая болезнь у рыб — не результат попадания пузырьков в жабры, а следствие перенасыщения воды растворёнными газами. В статье объясняются реальные механизмы болезни, типичные заблуждения и меры профилактики.",
+      "keywords": "газопузырьковая болезнь,рыбы,перенасыщение газами,TGP,эмболия,жабры,пузырьки,ихтиопатология,диагностика,аквариум",
+      "latinNames": [],
+      "version": "90844902c3fe4e3d430f4f0a5b935944b843986f52b362dd3f7744a62bc3f14a",
+      "sha256": "90844902c3fe4e3d430f4f0a5b935944b843986f52b362dd3f7744a62bc3f14a"
+    },
+    {
+      "id": "/ru/posts/coming/",
+      "language": "ru",
+      "file": "site/ru/posts/coming/index.html",
+      "categories": [
+        "Руководство",
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "мазки",
+        "патология",
+        "окраска",
+        "диагностика",
+        "карантин"
+      ],
+      "description": "Карантин как изоляция, диагностика и оценка риска. Осмотр рыб после перевозки, соскобы, мазки, смывы с жабр и основания для лечения или профилактической обработки.",
+      "keywords": "транспортировка рыб,диагностика рыб,мазки с рыбы,окраска метиленовой синью,микрофлора рыбы,бактерии в мазке,криптокарион,инфекции у рыб,метиленовая синь,малахитовый зелёный,окраска по Цилю,рыба после переезда,карантин рыб,осмотр рыбы под микроскопом,гидробионты,аквариумная ветеринария",
+      "latinNames": [],
+      "version": "bbcceb2c674267c74be60302afc80e8ce71fb66e6e5adfab699bf18ff6c9a9a1",
+      "sha256": "bbcceb2c674267c74be60302afc80e8ce71fb66e6e5adfab699bf18ff6c9a9a1"
+    },
+    {
+      "id": "/ru/posts/crypt/",
+      "language": "ru",
+      "file": "site/ru/posts/crypt/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "Cryptocaryon",
+        "Паразит",
+        "жабры",
+        "диагностика",
+        "белые точки"
+      ],
+      "description": "Научно обоснованный разбор биологии Cryptocaryon irritans: жизненный цикл, терминология tomont, theront, trophont, миф о «вездесущем паразите» и реальные механизмы распространения.",
+      "keywords": "cryptocaryon,cryptocaryon irritans,морской ихтиофтириоз,marine ich,tomont,theront,trophont,паразиты морских рыб,диагностика рыб,fish parasites",
+      "latinNames": [],
+      "version": "c3b621307d2554becae2b9abfe2b3e4a50a03d0bef51a48aa7a1ec7ed62a74c8",
+      "sha256": "c3b621307d2554becae2b9abfe2b3e4a50a03d0bef51a48aa7a1ec7ed62a74c8"
+    },
+    {
+      "id": "/ru/posts/crypto/",
+      "language": "ru",
+      "file": "site/ru/posts/crypto/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "грибы",
+        "микология",
+        "ихтиопатология",
+        "микроскопия"
+      ],
+      "description": "Округлые структуры с выраженным halo, морфологически сходные с криптококками. Разбор морфологии и ограничений интерпретации.",
+      "keywords": "морская биология,аквариум,рыбы,паразиты",
+      "latinNames": [],
+      "version": "31a5afbcf7779bde939fc030e2d241067cdb8ff7963e0a11677b067000df7790",
+      "sha256": "31a5afbcf7779bde939fc030e2d241067cdb8ff7963e0a11677b067000df7790"
+    },
+    {
+      "id": "/ru/posts/cryptocaryon-control/",
+      "language": "ru",
+      "file": "site/ru/posts/cryptocaryon-control/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "Cryptocaryon",
+        "криптокарионоз",
+        "лечение рыб",
+        "паразиты",
+        "морские рыбы"
+      ],
+      "description": "Практический разбор лечения криптокарионоза у морских рыб: почему уничтожение паразита не должно становиться важнее состояния самой рыбы, как быстро снизить паразитарную нагрузку и уменьшить вероятность повторного заражения.",
+      "keywords": "криптокарионоз,Cryptocaryon irritans,лечение криптокарионоза,морской ихтиофтириоз,marine ich,трофонт,томонт,теронт,пресноводная ванна,механическое удаление паразитов,лечение морских рыб,паразиты морских рыб",
+      "latinNames": [],
+      "version": "f2e195daa40bfcc6bc9aa641357b5cf7ab6060fb055b309502ab3885f43d979c",
+      "sha256": "f2e195daa40bfcc6bc9aa641357b5cf7ab6060fb055b309502ab3885f43d979c"
+    },
+    {
+      "id": "/ru/posts/elephantfly/",
+      "language": "ru",
+      "file": "site/ru/posts/elephantfly/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "научное мышление",
+        "доказательства",
+        "документация",
+        "диагностика",
+        "фотографии",
+        "видео",
+        "Fossa Method"
+      ],
+      "description": "Почему в науке недостаточно красивой гипотезы. О роли фотографий, видео, препаратов и исходных данных в построении и проверке научных выводов.",
+      "keywords": "научный метод,доказательства,гипотеза,воспроизводимость,фотографии в науке,видео в науке,документация,научное мышление,диагностика рыб,Fossa Method",
+      "latinNames": [],
+      "version": "8f994830d2ae03460c5d4db153fe70a6f2d8d2a6f5f88e0fa2c173ac4034ad14",
+      "sha256": "8f994830d2ae03460c5d4db153fe70a6f2d8d2a6f5f88e0fa2c173ac4034ad14"
+    },
+    {
+      "id": "/ru/posts/finerosion/",
+      "language": "ru",
+      "file": "site/ru/posts/finerosion/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "плавники",
+        "патология",
+        "диагностика",
+        "бактерии",
+        "аквариум"
+      ],
+      "description": "Разрушение плавников у рыб не всегда связано с бактериальной инфекцией. Строение лепидотрихий, неинфекционная эрозия, колумнариоз и границы диагностики.",
+      "keywords": "плавниковая гниль,плавниковая гниль у рыб,плавниковая гниль лечение,разрушение плавников у рыб,рваные плавники у рыбы,fin rot,fin erosion,columnaris,Flavobacterium columnare,fish fin rot,fish diseases",
+      "latinNames": [],
+      "version": "f8a206f1b74fc68fb169fa8a3a335afcb61ae7555f72e57034a4263ed53c7baf",
+      "sha256": "f8a206f1b74fc68fb169fa8a3a335afcb61ae7555f72e57034a4263ed53c7baf"
+    },
+    {
+      "id": "/ru/posts/fossa-method/",
+      "language": "ru",
+      "file": "site/ru/posts/fossa-method/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "мышление",
+        "научный метод",
+        "теория систем",
+        "диагностика",
+        "исследования"
+      ],
+      "description": "Наблюдение, ограничения, модели, понимание и поиск механизмов. Попытка сформулировать принципы, которые лежат в основе диагностики, исследований и принятия решений.",
+      "keywords": "Fossa Method,системное мышление,научный метод,критическое мышление,теория систем,ограничения системы,границы применимости,наблюдение и объяснение,мышление исследователя",
+      "latinNames": [],
+      "version": "81a5f296733135871c4753d887dab74ab20cb40a58d5cca00f324cb50b50cec8",
+      "sha256": "81a5f296733135871c4753d887dab74ab20cb40a58d5cca00f324cb50b50cec8"
+    },
+    {
+      "id": "/ru/posts/freshfish/",
+      "language": "ru",
+      "file": "site/ru/posts/freshfish/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "вскрытие",
+        "патология",
+        "паразиты",
+        "диагностика"
+      ],
+      "description": "Развенчиваем миф: почему вскрывать рыбу можно даже спустя несколько часов, а не только в первые 30 минут.",
+      "keywords": "вскрытие рыбы,ихтиопатология,посмертные изменения,паразиты,диагностика рыб,мифы аквариумистики,патология рыб",
+      "latinNames": [],
+      "version": "de14dace8cb3e505893a9bed4d97e198b01a947b8ecae065dc53e16bcbf998b9",
+      "sha256": "de14dace8cb3e505893a9bed4d97e198b01a947b8ecae065dc53e16bcbf998b9"
+    },
+    {
+      "id": "/ru/posts/fungi/",
+      "language": "ru",
+      "file": "site/ru/posts/fungi/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "грибы",
+        "микология",
+        "ихтиопатология",
+        "микроскопия",
+        "диагностика"
+      ],
+      "description": "Грибные структуры у рыб могут отражать как поверхностную колонизацию, так и инвазивный процесс. В статье рассматриваются морфологические признаки, локализация и диагностические критерии интерпретации.",
+      "keywords": "морская биология,аквариум,рыбы,паразиты",
+      "latinNames": [],
+      "version": "2dbea67e466696732066a09cf8877b18203396192ab0be5cbb71519a12697a69",
+      "sha256": "2dbea67e466696732066a09cf8877b18203396192ab0be5cbb71519a12697a69"
+    },
+    {
+      "id": "/ru/posts/goussia/",
+      "language": "ru",
+      "file": "site/ru/posts/goussia/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "Кокцидии",
+        "Паразиты",
+        "Микроскопия",
+        "Диагностика"
+      ],
+      "description": "Кокцидии рода Goussia у рыб. Морфология ооцист, спороцист и споразоитов, диагностика и интерпретация микроскопических находок.",
+      "keywords": "кокцидии у рыб,Goussia,эймерии рыбы,микроскопия рыб,ихтиопатология,ооцисты,спороцисты,споразоиты,fish coccidia,goussia fish",
+      "latinNames": [],
+      "version": "d9ebdb2a7373c9aeaefda3694557feed753453839b1c1113c1cd1e45a90f4cb3",
+      "sha256": "d9ebdb2a7373c9aeaefda3694557feed753453839b1c1113c1cd1e45a90f4cb3"
+    },
+    {
+      "id": "/ru/posts/health-is-not-sterility/",
+      "language": "ru",
+      "file": "site/ru/posts/health-is-not-sterility/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "здоровье",
+        "иммунитет",
+        "паразиты",
+        "лечение рыб",
+        "эволюция",
+        "аквариумные системы"
+      ],
+      "description": "Почему присутствие микроорганизмов и паразитов не всегда означает болезнь, иммунитет не обязан уничтожать их полностью, а применение лекарственных средств требует оценки состояния животного, среды и последствий вмешательства.",
+      "keywords": "здоровье животных,стерильность,иммунитет рыб,паразиты рыб,носительство,клинические признаки,лечение рыб,лекарственные препараты,аквариумные системы,эволюция паразитизма,Cryptocaryon irritans",
+      "latinNames": [],
+      "version": "d1d3f0bd7061716429a3aea2f24b23842b86da9c77e257e3cb1ffc9a8ba30368",
+      "sha256": "d1d3f0bd7061716429a3aea2f24b23842b86da9c77e257e3cb1ffc9a8ba30368"
+    },
+    {
+      "id": "/ru/posts/hexa/",
+      "language": "ru",
+      "file": "site/ru/posts/hexa/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "ихтиопатология",
+        "паразитология рыб",
+        "кишечные заболевания",
+        "диагностика",
+        "аквариумные мифы"
+      ],
+      "description": "Почему гексамитиды не являются нормальной микрофлорой кишечника рыб, откуда берётся миф о «внутренних паразитах», и как на самом деле развивается кишечная патология.",
+      "keywords": "гексамитоз,гексамита,кишечные паразиты рыб,внутренние паразиты,истощение рыб,белый кал,диагностика рыб,ихтиопатология,паразиты рыб",
+      "latinNames": [],
+      "version": "60ff9d8f7624f8bc0fe1f6c043aa70389a48a10a7fa9ac4cf35a2578eaab0f58",
+      "sha256": "60ff9d8f7624f8bc0fe1f6c043aa70389a48a10a7fa9ac4cf35a2578eaab0f58"
+    },
+    {
+      "id": "/ru/posts/histoplasma-like/",
+      "language": "ru",
+      "file": "site/ru/posts/histoplasma-like/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "Гранулемы",
+        "Микология",
+        "Диагностика",
+        "Микроскопия"
+      ],
+      "description": "Гранулемы в почках и селезенке рыб при отрицательной реакции на микобактерии. Выявление внутриклеточных дрожжеподобных грибов и разбор дифференциальной диагностики.",
+      "keywords": "гранулемы у рыб,ихтиопатология,гистоплазма,histoplasma-like,микобактериоз,дифференциальная диагностика,микроскопия рыб",
+      "latinNames": [],
+      "version": "5fb058bdb82245294b93dd9e3138c60bdd1898aeb6a783b7c8f9ca999d3f67bd",
+      "sha256": "5fb058bdb82245294b93dd9e3138c60bdd1898aeb6a783b7c8f9ca999d3f67bd"
+    },
+    {
+      "id": "/ru/posts/ichthyophthirius/",
+      "language": "ru",
+      "file": "site/ru/posts/ichthyophthirius/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "Ichthyophthirius",
+        "Паразит",
+        "жабры",
+        "диагностика",
+        "белые точки"
+      ],
+      "description": "Разбор биологии Ichthyophthirius multifiliis жизненный цикл, терминология цисты, миф о вездесущем паразите и реальные механизмы распространения.",
+      "keywords": "ихтиофтириус,ихтиофтириоз,манка рыб,tomont,theront,trophont,циста,паразиты рыб,диагностика рыб,fish parasites,Ichthyophthirius multifiliis,aquarium disease",
+      "latinNames": [],
+      "version": "c353c0a141f011b80f9de75f93322e63ae0960ddc34d6027cf9a7bcccf20e81a",
+      "sha256": "c353c0a141f011b80f9de75f93322e63ae0960ddc34d6027cf9a7bcccf20e81a"
+    },
+    {
+      "id": "/ru/posts/index_desease/",
+      "language": "ru",
+      "file": "site/ru/posts/index_desease/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "лечение"
+      ],
+      "description": "Почему привычная схема лечения ещё не становится обоснованной терапией. На примере FMC разбираем, как концентрация, время экспозиции, предполагаемый возбудитель и состояние рыбы определяют смысл обработки.",
+      "keywords": "FMC,формалин,малахитовый зелёный,метиленовый синий,лечение рыб,экспозиция",
+      "latinNames": [],
+      "version": "cc6584094b689673670c14833f30bc8e3ae650096e5195a046d379a4cc278d3a",
+      "sha256": "cc6584094b689673670c14833f30bc8e3ae650096e5195a046d379a4cc278d3a"
+    },
+    {
+      "id": "/ru/posts/index_fish_scrab/",
+      "language": "ru",
+      "file": "site/ru/posts/index_fish_scrab/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "Рыба трётся о грунт — но действительно ли она «чешется», и тем более «чешет жабры»? Разбираем, где заканчивается наблюдение и начинается интерпретация поведения.",
+      "keywords": "flashing,рыба чешется,поведение рыб,паразиты рыб,жабры,диагностика",
+      "latinNames": [],
+      "version": "5f4fa50088210c858fc7b69d273cf35581e037d376e15e8b414d1d4c7883445b",
+      "sha256": "5f4fa50088210c858fc7b69d273cf35581e037d376e15e8b414d1d4c7883445b"
+    },
+    {
+      "id": "/ru/posts/index_granulomas/",
+      "language": "ru",
+      "file": "site/ru/posts/index_granulomas/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "Гранулёмы, некроз и микобактериоз рыб: почему сходные морфологические признаки не означают одинаковую этиологию и не могут служить самостоятельным основанием для диагноза.",
+      "keywords": "гранулёмы у рыб,микобактериоз рыб,дифференциальная диагностика,патоморфология рыб,гранулематозное воспаление,некроз",
+      "latinNames": [],
+      "version": "fd8fafdf5b00eb0e169e36fab59921f8aa7c47ab424ea42d61d5e4c796fd8d88",
+      "sha256": "fd8fafdf5b00eb0e169e36fab59921f8aa7c47ab424ea42d61d5e4c796fd8d88"
+    },
+    {
+      "id": "/ru/posts/index_metod/",
+      "language": "ru",
+      "file": "site/ru/posts/index_metod/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "Что можно получить от окраски, если классический метод Циля–Нильсена невозможно выполнить полностью? Разбираем роль фенола, нагревания и кислотного обесцвечивания и учимся отделять наблюдение от того, что метод действительно доказывает.",
+      "keywords": "Циль-Нильсен,микобактерии,нокардии,Nocardia,карболовый фуксин,кислотоустойчивость,окраска бактерий,ихтиопатология",
+      "latinNames": [],
+      "version": "09230e7c6ec4a07806aeed2c804f5f838ada2ffc0046e398a83f15a2154975a1",
+      "sha256": "09230e7c6ec4a07806aeed2c804f5f838ada2ffc0046e398a83f15a2154975a1"
+    },
+    {
+      "id": "/ru/posts/intracellular/",
+      "language": "ru",
+      "file": "site/ru/posts/intracellular/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "гранулемы",
+        "патология",
+        "микроскопия",
+        "грибки",
+        "эймерии",
+        "криптоспоридии"
+      ],
+      "description": "Подборка реальных наблюдений: дрожжеподобные внутриклеточные структуры, эймерии, криптоспоридии и грибные формы у рыб.",
+      "keywords": "гранулемы у рыб,микобактериоз,эймерии,криптоспоридии,грибки у рыб,микроскопия рыб",
+      "latinNames": [],
+      "version": "d98b4b1546962d90603b1d500036ead90dbdd3984d3761ec8659d15102e45f61",
+      "sha256": "d98b4b1546962d90603b1d500036ead90dbdd3984d3761ec8659d15102e45f61"
+    },
+    {
+      "id": "/ru/posts/medicines_poisons/",
+      "language": "ru",
+      "file": "site/ru/posts/medicines_poisons/index.html",
+      "categories": [
+        "Аверс-Реверс"
+      ],
+      "tags": [
+        "Лечение",
+        "Красители",
+        "Формалин",
+        "Дозировки"
+      ],
+      "description": "Лекарства в аквариумистике: спасение или угроза? Разбираем плюсы и минусы антибиотиков, формалина, метиленовой сини и малахитового зелёного.",
+      "keywords": "лекарства для рыб,лечение рыб,аквариумистика,формалин,малахитовый зелёный,метиленовая синь,антибиотики для рыб,побочные эффекты,ихтиопатология,токсичность,паразиты,аквариумные болезни,fish medication,aquarium treatment,fish antibiotics,malachite green,formalin toxicity,methylene blue,aquaculture health",
+      "latinNames": [],
+      "version": "e584127980a4a55891a2dace889d603c4e437d58383c61e4cf66019ae310c5df",
+      "sha256": "e584127980a4a55891a2dace889d603c4e437d58383c61e4cf66019ae310c5df"
+    },
+    {
+      "id": "/ru/posts/operation/",
+      "language": "ru",
+      "file": "site/ru/posts/operation/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "Хирургия",
+        "Анестезия",
+        "Операционный стол",
+        "Разрез",
+        "Швы",
+        "Уход за рыбами"
+      ],
+      "description": "Руководство по проведению хирургических операций на рыбах",
+      "keywords": "рыбы,гидробионты,операции,хирургия,анестезия,разрез,швы,уход за животными,ихтиопатология,аквариумные рыбы",
+      "latinNames": [],
+      "version": "3ec088cbfbfcbb334ac6a7c966b47a93dfd3cda8251b97090538f5be9e8144f0",
+      "sha256": "3ec088cbfbfcbb334ac6a7c966b47a93dfd3cda8251b97090538f5be9e8144f0"
+    },
+    {
+      "id": "/ru/posts/rules/",
+      "language": "ru",
+      "file": "site/ru/posts/rules/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "аквариум",
+        "болезни рыб",
+        "падёж",
+        "диагностика"
+      ],
+      "description": "Базовые рекомендации по диагностике и уходу за аквариумными рыбами: что делать при падеже, как интерпретировать аппетит, когда лечить бактериальные инфекции.",
+      "keywords": "аквариумные рыбы,болезни рыб,лечение,патология,уход за аквариумом",
+      "latinNames": [],
+      "version": "e17ee8561cd136d9c212ff563efa958c6cad7cff59287c70fb815fd74c92fcbd",
+      "sha256": "e17ee8561cd136d9c212ff563efa958c6cad7cff59287c70fb815fd74c92fcbd"
+    },
+    {
+      "id": "/ru/posts/science/",
+      "language": "ru",
+      "file": "site/ru/posts/science/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "метод",
+        "мышление",
+        "диагностика"
+      ],
+      "description": "О том, как формируется знание, почему уверенность часто опережает понимание и как научный метод помогает не путать наблюдение с объяснением.",
+      "keywords": "научный метод,диагностика рыб,мышление,наблюдение,ошибки,интерпретация",
+      "latinNames": [],
+      "version": "78901e59c0eef83035ff60ab9d19f1ca3abdd890a400b762ec73e7a1e0c01b42",
+      "sha256": "78901e59c0eef83035ff60ab9d19f1ca3abdd890a400b762ec73e7a1e0c01b42"
+    },
+    {
+      "id": "/ru/posts/size/",
+      "language": "ru",
+      "file": "site/ru/posts/size/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "ихтиопатология",
+        "ветеринария рыб",
+        "диагностика",
+        "аквариумистика",
+        "клиническая практика"
+      ],
+      "description": "Разбор мифа о смертельности диагностических процедур у рыб. Почему соскобы, мазки и осмотр являются нелетальными и в каких случаях рыбы погибают после манипуляций.",
+      "keywords": "ихтиопатология,диагностика рыб,нелетальные методы,соскоб,мазок,осмотр рыб,стресс у рыб,декомпенсация",
+      "latinNames": [],
+      "version": "eea50f4f13943d2ef4c7c299aad42aa48f4b2bbd93436b5e3114c5f28507bb66",
+      "sha256": "eea50f4f13943d2ef4c7c299aad42aa48f4b2bbd93436b5e3114c5f28507bb66"
+    },
+    {
+      "id": "/ru/posts/smear/",
+      "language": "ru",
+      "file": "site/ru/posts/smear/index.html",
+      "categories": [
+        "Руководство"
+      ],
+      "tags": [
+        "Микробиология",
+        "Красители",
+        "Посев",
+        "Диагностика",
+        "Окрашевание"
+      ],
+      "description": "История о том, почему микроскопия мазка не менее важна, чем бактериологический посев, и как отсутствие воспаления не всегда означает отсутствие диагноза. Размышления, примеры и практика.",
+      "keywords": "микроскопия,бакпосев,диагностика,рыб,мазок-отпечаток,бактериальные инфекции,вскрытие,аквариумные рыбы,ихтиопатология,патоморфология,микробиология",
+      "latinNames": [],
+      "version": "e80381aa1b06077ccdd1557884f62430cfcda913a638b035fe8cc1c1309311b5",
+      "sha256": "e80381aa1b06077ccdd1557884f62430cfcda913a638b035fe8cc1c1309311b5"
+    },
+    {
+      "id": "/ru/posts/stress/",
+      "language": "ru",
+      "file": "site/ru/posts/stress/index.html",
+      "categories": [
+        "Мифы и реальность"
+      ],
+      "tags": [
+        "Стресс",
+        "Физиология",
+        "Иммунитет",
+        "Диагностика"
+      ],
+      "description": "Стресс — естественная физиологическая реакция организма, а не универсальное объяснение заболеваний рыб. Роль адреналина и кортизола, влияние на иммунитет и диагностическая ценность термина.",
+      "keywords": "стресс у рыб,аквариумные рыбы,кортизол,адреналин,иммунитет рыб,стрессовая реакция,гомеостаз,адаптация,ихтиопатология,диагностика заболеваний рыб,Fossa Method",
+      "latinNames": [],
+      "version": "3ba001b8bc4f20b58d538a93ebd7caf0bff19922cc18d8fe37116c049bca34d4",
+      "sha256": "3ba001b8bc4f20b58d538a93ebd7caf0bff19922cc18d8fe37116c049bca34d4"
+    },
+    {
+      "id": "/ru/posts/swallows_and_infusoria/",
+      "language": "ru",
+      "file": "site/ru/posts/swallows_and_infusoria/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "Fossa Method",
+        "Диагностика",
+        "Инфузории",
+        "Сапролегния",
+        "Научное мышление"
+      ],
+      "description": "Почему ласточки летают низко, при чём здесь инфузории и сапролегния и как не перепутать наблюдение с причиной заболевания рыб.",
+      "keywords": "ласточки и инфузории,наблюдение и причина,причинно-следственная связь,ихтиопатология,Tetrahymena,Saprolegnia,Fossa Method",
+      "latinNames": [],
+      "version": "8c99ef5d1229642f0e7bf3f478d8a95b1765e8446942267489fa3609b9aceaf5",
+      "sha256": "8c99ef5d1229642f0e7bf3f478d8a95b1765e8446942267489fa3609b9aceaf5"
+    },
+    {
+      "id": "/ru/posts/twigs_and_sticks/",
+      "language": "ru",
+      "file": "site/ru/posts/twigs_and_sticks/index.html",
+      "categories": [
+        "Method"
+      ],
+      "tags": [
+        "микроскопия",
+        "диагностика",
+        "бактерии",
+        "ихтиопатология"
+      ],
+      "description": "Нокардии и микобактерии у рыб: сравнение морфологии, кислотоустойчивости, патогенности и антибиотикорезистентности, границы диагностики.",
+      "keywords": "Nocardia,Mycobacterium,актиномицеты,нокардиоз рыб,микобактериоз рыб,кислотоустойчивость,патогенность,антибиотикорезистентность,гранулёмы",
+      "latinNames": [],
+      "version": "d943a0fddc9bbdca5f4ccbfcd4a94ecb96b9dcd6d8326770349d13646910b443",
+      "sha256": "d943a0fddc9bbdca5f4ccbfcd4a94ecb96b9dcd6d8326770349d13646910b443"
+    }
+  ],
+  "files": {
+    "indices/en/index.json": {
+      "sha256": "575a880d03a6bb9f7a79b8a95c90122615b543bf6226b16de17a7c22decfe4e8",
+      "bytes": 5112101
+    },
+    "indices/ru/index.json": {
+      "sha256": "6b9ca25017523c901fa36a59ddc5d7aad4ddeedb7d98920b59f0b2f7e234be8e",
+      "bytes": 5572392
+    },
+    "media.json": {
+      "sha256": "9fc644d24720839931f8efd5789a2c4db596ffeca05897a1a96df5206962d882",
+      "bytes": 56219
+    },
+    "PaperMod-LICENSE.txt": {
+      "sha256": "c16d17344ef4ab18cb5d5f6093de063bf829d63d8cf91582d78d8973e68759e0",
+      "bytes": 1123
+    },
+    "reader.css": {
+      "sha256": "6fcaad6157de5dc03b3afdfa54eed15f6fe4d0f2992955da56474828c01b8057",
+      "bytes": 3365
+    },
+    "reader.js": {
+      "sha256": "fe7e4fe66308af7d410e4ca9b8f0bd52aa34cf402c1ffc1fdda9ca3341c27398",
+      "bytes": 4813
+    },
+    "site/assets/css/stylesheet.5d16606b3b262f68dba4c8eb806dfa08d7cd61bea743e38c2c874dc48eaaecbb.css": {
+      "sha256": "46dbda5a62da1ac79a1f20b07f607d9a88135458a5a3c03ab56243f237bd90ce",
+      "bytes": 46375
+    },
+    "site/css/carousel.css": {
+      "sha256": "480c62d41b811addcac89c0d29d731b31b6fc38b4900ba05c12d6f8aeae265a1",
+      "bytes": 1457
+    },
+    "site/css/custom.css": {
+      "sha256": "647645ca7c2a185761c53638b6c565a7ddf560d9f9810a41bb37494ab20f43d8",
+      "bytes": 586
+    },
+    "site/css/fossa-microscope-modern.css": {
+      "sha256": "7e996631f47f1cc346982f1a6b297d5c3f7f1be273a4b90236426a3c87859373",
+      "bytes": 10756
+    },
+    "site/css/fossa-toggle.css": {
+      "sha256": "80b8737db28272f6a8e815da8c9a0d678eb7d98a4a25e99dcf09e46c54efb9d7",
+      "bytes": 3539
+    },
+    "site/css/tiff-stack.css": {
+      "sha256": "b657cd6d75b09c968beaa7081859204c03e0092f61951303e22384158f5cc232",
+      "bytes": 5476
+    },
+    "site/css/toggle.css": {
+      "sha256": "8fca2d08501562b198d785041608b006a266a9d41dcb3b111d837907921d7af0",
+      "bytes": 663
+    },
+    "site/css/toggleblock.css": {
+      "sha256": "5bff805fca6845cdbcd57047c8e3250df002293b55bd6b0fd45c6d58478c6f8e",
+      "bytes": 5511
+    },
+    "site/en/f/biotop/index.html": {
+      "sha256": "33fa932703f8072d186b7a180dcae75a47176df2c8e0a728b4d927d93f7f6a48",
+      "bytes": 32627
+    },
+    "site/en/f/finerosion/index.html": {
+      "sha256": "394db232cd8a06e56883a4c29b87c09d76c1352abcb1d3c06fe3a578bd388845",
+      "bytes": 13844
+    },
+    "site/en/f/index_desease/index.html": {
+      "sha256": "162d59ef0debecf55ba73f9968fd193a5d9819032bed5973a5b1243f0cbd2c92",
+      "bytes": 13995
+    },
+    "site/en/f/index_fish_scrab/index.html": {
+      "sha256": "52d97d6fa4deed9d1b8c3feb1efe2cf659de95958a499fede33921053b732930",
+      "bytes": 13383
+    },
+    "site/en/f/index_granulomas/index.html": {
+      "sha256": "14cf16a63e203cacce9f605f90a0d3a8e862dd1bae652a34856af94548da4548",
+      "bytes": 14072
+    },
+    "site/en/f/index_metod/index.html": {
+      "sha256": "0a4640f170c563d0f6cb01f594cbf8545081ee3270c1bcf8447c8d4baa896044",
+      "bytes": 19464
+    },
+    "site/en/f/stress/index.html": {
+      "sha256": "4e7b3b0043fc8ce6624e882ef6d572462cc07fdc5bd9c769513f0a0bed0b45dc",
+      "bytes": 33171
+    },
+    "site/en/f/twigs_and_sticks/index.html": {
+      "sha256": "9f36b00ff6422b81aee64bea1ddb18d84b25752e0bd9d4c3a6c725de4c1ed7c2",
+      "bytes": 108803
+    },
+    "site/en/fo/finerosion/index.html": {
+      "sha256": "5661d6141b9162126688b51d0909758aa149c37e7af8b166069ae9921ff9fb36",
+      "bytes": 20981
+    },
+    "site/en/fo/index_desease/index.html": {
+      "sha256": "eea6b0ccd07944732a159baca79662685dfaab089af495591f4ed6c8fe1485aa",
+      "bytes": 18338
+    },
+    "site/en/fo/index_fish_scrab/index.html": {
+      "sha256": "707f8791803d039633d141b8d45bcea51eba92e0ba57d17e3890b08f8b292a03",
+      "bytes": 18166
+    },
+    "site/en/fo/index_granulomas/index.html": {
+      "sha256": "90160bf33e06eb7cb830469a16b2e33012d281aec32832a236941012af81f235",
+      "bytes": 18833
+    },
+    "site/en/fo/index_metod/index.html": {
+      "sha256": "a7eab04d2fc2ddd848eb3d0acd92917d4d8a64d9bd0b6ab78473b0ce1d7867dd",
+      "bytes": 23841
+    },
+    "site/en/fo/twigs_and_sticks/index.html": {
+      "sha256": "ce927e46fd60f0da32919e69f86ca74c8b0821efb92217316f753666b4e2fe6b",
+      "bytes": 115913
+    },
+    "site/en/posts/ai_forever/index.html": {
+      "sha256": "bae9f3524d13bf2faf9d1207d77bc0b38372ab97e24e96cdcd24a360d71d40e1",
+      "bytes": 20311
+    },
+    "site/en/posts/aquarium-data/index.html": {
+      "sha256": "f4398cd0bba8c966a97247af9bd43812c40ddfbfb7516f44c06b275d75108bad",
+      "bytes": 48961
+    },
+    "site/en/posts/biotop/index.html": {
+      "sha256": "5bd5b438e25786e61c17a18622fc9a58102ea97aac44c6546a2638d0df6ba3bf",
+      "bytes": 60012
+    },
+    "site/en/posts/bubble_diagnoz/index.html": {
+      "sha256": "e199b3ab1b52d4bff38d2bc5e366f1625da65f36910bdb60f0acef9871b1ccc9",
+      "bytes": 29589
+    },
+    "site/en/posts/bublle/index.html": {
+      "sha256": "25262e63e51943ba7bf4a1571bb1db978515225ab72619a5b788746acf88983c",
+      "bytes": 22220
+    },
+    "site/en/posts/coming/index.html": {
+      "sha256": "88739625317ac098b29d5a2acfc40ff30272fd145c709b520d8629cf333a89ad",
+      "bytes": 64428
+    },
+    "site/en/posts/crypt/index.html": {
+      "sha256": "9382cb4e19eabe4719c29e7448d763961cb2d719d2fbb12a43bc59ca92d57730",
+      "bytes": 24891
+    },
+    "site/en/posts/crypto/index.html": {
+      "sha256": "03d68dcfa16ffbdf9ccb7fc59cb39be30e2e2fbe7ef0b619846cd5fe83560d6f",
+      "bytes": 12706
+    },
+    "site/en/posts/cryptocaryon-control/index.html": {
+      "sha256": "f8cd5485d2acbd534744dee0d34b07f96af5fadee64b515778d57b40c6c75616",
+      "bytes": 38847
+    },
+    "site/en/posts/elephantfly/index.html": {
+      "sha256": "2044d9955546558419caf076acdf5645b17a36743b5f16f2cd15a0318d6659b6",
+      "bytes": 18893
+    },
+    "site/en/posts/finerosion/index.html": {
+      "sha256": "ec8375417339585223629ba3598323c6ba472648b9c0b04103a279e1a1e69842",
+      "bytes": 25839
+    },
+    "site/en/posts/fish-autopsy-myth/index.html": {
+      "sha256": "f55af8bb316ca8f12404ead590a9d59665732e9029df857e793b5b96b6b06545",
+      "bytes": 16418
+    },
+    "site/en/posts/fossa-method/index.html": {
+      "sha256": "f5f5817e083a042dbc695da481f3448e110c21a1a264492b38e2abc8f077207b",
+      "bytes": 22984
+    },
+    "site/en/posts/fungi/index.html": {
+      "sha256": "edf8238cea3f9f2fb1394a563879a1f5de936e883922c9db93106bc221a9e147",
+      "bytes": 16459
+    },
+    "site/en/posts/goussia/index.html": {
+      "sha256": "5e368d225659e20833c36f2652a3d22ea48e916082d8fce6b28891fa7f5d5e88",
+      "bytes": 15556
+    },
+    "site/en/posts/health-is-not-sterility/index.html": {
+      "sha256": "9c08f48e4096a58075be6bc2fe730869dc5e1133b037967ca4c262352242d58b",
+      "bytes": 21447
+    },
+    "site/en/posts/hexa/index.html": {
+      "sha256": "35751184e816e432787e5e730d3f5b7127c9a5e8eec34593be2f235a6bdb9d44",
+      "bytes": 17095
+    },
+    "site/en/posts/histoplasma-like/index.html": {
+      "sha256": "a51f9e872cf578db37d5f7f0fe237b21f38a7affabb1b1589af711ccef24117d",
+      "bytes": 16277
+    },
+    "site/en/posts/ichthyophthirius/index.html": {
+      "sha256": "ea5d3fc0d4910482280a59697bf41a35ee1d877ee9bd1ef9ea3028ff80926717",
+      "bytes": 18990
+    },
+    "site/en/posts/index_desease/index.html": {
+      "sha256": "ac8206b69b18d3aad88de6ae164963aae34efa546f8fbae8ffb0b88b7dac60b9",
+      "bytes": 20923
+    },
+    "site/en/posts/index_fish_scrab/index.html": {
+      "sha256": "56f12cdbc04e7a1d0991c386d42aad1c3a1ea9330f0bc01abfa1d3bd40502c36",
+      "bytes": 16749
+    },
+    "site/en/posts/index_granulomas/index.html": {
+      "sha256": "273c39f659b4a499d0003b1e088c4f97227d3b5251911e7f37da465f4c8e1b01",
+      "bytes": 79191
+    },
+    "site/en/posts/index_metod/index.html": {
+      "sha256": "35e44f5a17f7e6db9ab60e357f09ef4e780b03ab55c9d94f7dc3fab0c845b928",
+      "bytes": 112189
+    },
+    "site/en/posts/intracellular/index.html": {
+      "sha256": "4ec5ea069e2174faab20042a4d0ddb1b2eda4485815c586feb353c8b76379182",
+      "bytes": 10623
+    },
+    "site/en/posts/medicines_poisons/index.html": {
+      "sha256": "d818d1623c51337836c06f04cd343aa900e36957482ebe0c3bd52d7927a6dd0b",
+      "bytes": 16373
+    },
+    "site/en/posts/operation/index.html": {
+      "sha256": "eb2ad8d71c30932465206294107945c04714d22c04e54912fe46e0d2c2bd0887",
+      "bytes": 16550
+    },
+    "site/en/posts/rules/index.html": {
+      "sha256": "dd7e90e542899644293f6ee4a7d34a4383b0a79df79f18fd796e92cba2912df1",
+      "bytes": 18484
+    },
+    "site/en/posts/science/index.html": {
+      "sha256": "4dcb8dbc0bf5f4f0029a94d63e43230662ca4a5919b674972da8b6ebb225d975",
+      "bytes": 14793
+    },
+    "site/en/posts/size/index.html": {
+      "sha256": "1006274eb93f73643d27c3d4f85bb906ebb34a0c5624ed14359ae669ae7dfa9f",
+      "bytes": 19816
+    },
+    "site/en/posts/smear/index.html": {
+      "sha256": "2d87431acabd4ec82efaa4bbd84a51e54461548c05987a826c0a42edc05461f1",
+      "bytes": 12498
+    },
+    "site/en/posts/stress/index.html": {
+      "sha256": "4e0b01416c806826db8e7aac8519c8430fb04694c6ada7782881a9aa561dadab",
+      "bytes": 43324
+    },
+    "site/en/posts/twigs_and_sticks/index.html": {
+      "sha256": "b72b580700df504913cfb68e35ed2e1650fb7cc0414bbd2f585e234de4eda2e2",
+      "bytes": 125170
+    },
+    "site/js/carousel.js": {
+      "sha256": "e1b52ecb21fd761015e69eec1b1f7013419772ee179cc41c46f770aa2e88f1fd",
+      "bytes": 4878
+    },
+    "site/js/fossa-toggle.js": {
+      "sha256": "6299033df78ca1250b51489132ef7dd4ce498e7bc1c202a0d835b01f244a6547",
+      "bytes": 12232
+    },
+    "site/js/toggle.js": {
+      "sha256": "9b6ab57584df7148f87322d415781f9d7489627d9da57f769cb458a7df75a990",
+      "bytes": 690
+    },
+    "site/ru/f/biotop/index.html": {
+      "sha256": "9797ebf35ad218d899e96af755d92c0811d3d0c30eb1d0ec69cced8fcc73fb84",
+      "bytes": 49422
+    },
+    "site/ru/f/finerosion/index.html": {
+      "sha256": "fc9a37ca8dfa9971e536b5b0b86dc3111bc8cdbb8fe4effe06c191e9afbe8d57",
+      "bytes": 18095
+    },
+    "site/ru/f/index_desease/index.html": {
+      "sha256": "dbbf9dcb9c0ce0d00d83125cea8ad4bfcce39cfaf6add28f664b41de2eab9b64",
+      "bytes": 18513
+    },
+    "site/ru/f/index_fish_scrab/index.html": {
+      "sha256": "6e60fb678184da600683cb4148dde15b1047a1cdd417c8e4e8d178276a5dcf19",
+      "bytes": 17237
+    },
+    "site/ru/f/index_granulomas/index.html": {
+      "sha256": "7b91858aa29ff8f8fcee9df6dddd0b816312122699a4e622edec01d8c89bbca5",
+      "bytes": 19025
+    },
+    "site/ru/f/index_metod/index.html": {
+      "sha256": "e69fe4212a6550ebb4e9c4e266bc3aa998c501528ae3155af4e768cbcdf0655e",
+      "bytes": 25017
+    },
+    "site/ru/f/stress/index.html": {
+      "sha256": "6d138b7e884abc9c209b4bb6d65042988132256c1f3fb69a60395d5d731b3932",
+      "bytes": 45803
+    },
+    "site/ru/f/twigs_and_sticks/index.html": {
+      "sha256": "4dd350d6cb5050ee51bbd4ab3403bbcf9f6bf511b719b87a9353f8b70b377ee9",
+      "bytes": 113955
+    },
+    "site/ru/fo/finerosion/index.html": {
+      "sha256": "e5e85a7ad375bd5b8a8167c0fe883dbc15e598676fbe04d08f47c7bba68f9ae2",
+      "bytes": 28980
+    },
+    "site/ru/fo/index_desease/index.html": {
+      "sha256": "78ffe26002ff336f6fcb0a6470525b90f964e75cd59402d2245c5fc895ec8c86",
+      "bytes": 25050
+    },
+    "site/ru/fo/index_fish_scrab/index.html": {
+      "sha256": "12160e2b3606f1c378bcaf68ec31a75f99cc5467c9858ac67097b9d687cea981",
+      "bytes": 25184
+    },
+    "site/ru/fo/index_granulomas/index.html": {
+      "sha256": "2e64959fec556f151b8178f70c5ca96413fda4a0f94354eabda6b0ca89deb163",
+      "bytes": 25815
+    },
+    "site/ru/fo/index_metod/index.html": {
+      "sha256": "d31f3e2d49928144a5ba46b5dcf5bf7ff53c1c39e34c5a98616339edefd521bd",
+      "bytes": 32936
+    },
+    "site/ru/fo/twigs_and_sticks/index.html": {
+      "sha256": "f4d53662e7b095b8995ef0aee9880ae9d500e3b1772aba4fd271476a5b00c2dc",
+      "bytes": 124632
+    },
+    "site/ru/posts/ai_forever/index.html": {
+      "sha256": "f451478b51e794c13f65e33c5bc6e5b0bcea58569e1d8513f46d38bdb440b9fd",
+      "bytes": 30435
+    },
+    "site/ru/posts/aquarium-data/index.html": {
+      "sha256": "15ee71a8c857775523bf77a80b040c6327eb5a2373cde3c953a22527831494f0",
+      "bytes": 75475
+    },
+    "site/ru/posts/biotop/index.html": {
+      "sha256": "a1f65e4ea3b6b36aae68d0806871eed809be604c7f45fbc9d9c7ef1c0cb12b79",
+      "bytes": 95448
+    },
+    "site/ru/posts/bubble_diagnoz/index.html": {
+      "sha256": "be5485afcf6d118b4a6dc17685283345a6cac17383c62bc43e69fd5e26c83044",
+      "bytes": 40841
+    },
+    "site/ru/posts/bublle/index.html": {
+      "sha256": "90844902c3fe4e3d430f4f0a5b935944b843986f52b362dd3f7744a62bc3f14a",
+      "bytes": 30358
+    },
+    "site/ru/posts/coming/index.html": {
+      "sha256": "bbcceb2c674267c74be60302afc80e8ce71fb66e6e5adfab699bf18ff6c9a9a1",
+      "bytes": 98245
+    },
+    "site/ru/posts/crypt/index.html": {
+      "sha256": "c3b621307d2554becae2b9abfe2b3e4a50a03d0bef51a48aa7a1ec7ed62a74c8",
+      "bytes": 32423
+    },
+    "site/ru/posts/crypto/index.html": {
+      "sha256": "31a5afbcf7779bde939fc030e2d241067cdb8ff7963e0a11677b067000df7790",
+      "bytes": 17096
+    },
+    "site/ru/posts/cryptocaryon-control/index.html": {
+      "sha256": "f2e195daa40bfcc6bc9aa641357b5cf7ab6060fb055b309502ab3885f43d979c",
+      "bytes": 53036
+    },
+    "site/ru/posts/elephantfly/index.html": {
+      "sha256": "8f994830d2ae03460c5d4db153fe70a6f2d8d2a6f5f88e0fa2c173ac4034ad14",
+      "bytes": 26739
+    },
+    "site/ru/posts/finerosion/index.html": {
+      "sha256": "f8a206f1b74fc68fb169fa8a3a335afcb61ae7555f72e57034a4263ed53c7baf",
+      "bytes": 37270
+    },
+    "site/ru/posts/fossa-method/index.html": {
+      "sha256": "81a5f296733135871c4753d887dab74ab20cb40a58d5cca00f324cb50b50cec8",
+      "bytes": 32508
+    },
+    "site/ru/posts/freshfish/index.html": {
+      "sha256": "de14dace8cb3e505893a9bed4d97e198b01a947b8ecae065dc53e16bcbf998b9",
+      "bytes": 25320
+    },
+    "site/ru/posts/fungi/index.html": {
+      "sha256": "2dbea67e466696732066a09cf8877b18203396192ab0be5cbb71519a12697a69",
+      "bytes": 21031
+    },
+    "site/ru/posts/goussia/index.html": {
+      "sha256": "d9ebdb2a7373c9aeaefda3694557feed753453839b1c1113c1cd1e45a90f4cb3",
+      "bytes": 20438
+    },
+    "site/ru/posts/health-is-not-sterility/index.html": {
+      "sha256": "d1d3f0bd7061716429a3aea2f24b23842b86da9c77e257e3cb1ffc9a8ba30368",
+      "bytes": 39171
+    },
+    "site/ru/posts/hexa/index.html": {
+      "sha256": "60ff9d8f7624f8bc0fe1f6c043aa70389a48a10a7fa9ac4cf35a2578eaab0f58",
+      "bytes": 22608
+    },
+    "site/ru/posts/histoplasma-like/index.html": {
+      "sha256": "5fb058bdb82245294b93dd9e3138c60bdd1898aeb6a783b7c8f9ca999d3f67bd",
+      "bytes": 19975
+    },
+    "site/ru/posts/ichthyophthirius/index.html": {
+      "sha256": "c353c0a141f011b80f9de75f93322e63ae0960ddc34d6027cf9a7bcccf20e81a",
+      "bytes": 26905
+    },
+    "site/ru/posts/index_desease/index.html": {
+      "sha256": "cc6584094b689673670c14833f30bc8e3ae650096e5195a046d379a4cc278d3a",
+      "bytes": 26124
+    },
+    "site/ru/posts/index_fish_scrab/index.html": {
+      "sha256": "5f4fa50088210c858fc7b69d273cf35581e037d376e15e8b414d1d4c7883445b",
+      "bytes": 34932
+    },
+    "site/ru/posts/index_granulomas/index.html": {
+      "sha256": "fd8fafdf5b00eb0e169e36fab59921f8aa7c47ab424ea42d61d5e4c796fd8d88",
+      "bytes": 94479
+    },
+    "site/ru/posts/index_metod/index.html": {
+      "sha256": "09230e7c6ec4a07806aeed2c804f5f838ada2ffc0046e398a83f15a2154975a1",
+      "bytes": 140103
+    },
+    "site/ru/posts/intracellular/index.html": {
+      "sha256": "d98b4b1546962d90603b1d500036ead90dbdd3984d3761ec8659d15102e45f61",
+      "bytes": 15007
+    },
+    "site/ru/posts/medicines_poisons/index.html": {
+      "sha256": "e584127980a4a55891a2dace889d603c4e437d58383c61e4cf66019ae310c5df",
+      "bytes": 26968
+    },
+    "site/ru/posts/operation/index.html": {
+      "sha256": "3ec088cbfbfcbb334ac6a7c966b47a93dfd3cda8251b97090538f5be9e8144f0",
+      "bytes": 22019
+    },
+    "site/ru/posts/rules/index.html": {
+      "sha256": "e17ee8561cd136d9c212ff563efa958c6cad7cff59287c70fb815fd74c92fcbd",
+      "bytes": 25093
+    },
+    "site/ru/posts/science/index.html": {
+      "sha256": "78901e59c0eef83035ff60ab9d19f1ca3abdd890a400b762ec73e7a1e0c01b42",
+      "bytes": 20850
+    },
+    "site/ru/posts/size/index.html": {
+      "sha256": "eea50f4f13943d2ef4c7c299aad42aa48f4b2bbd93436b5e3114c5f28507bb66",
+      "bytes": 28136
+    },
+    "site/ru/posts/smear/index.html": {
+      "sha256": "e80381aa1b06077ccdd1557884f62430cfcda913a638b035fe8cc1c1309311b5",
+      "bytes": 16955
+    },
+    "site/ru/posts/stress/index.html": {
+      "sha256": "3ba001b8bc4f20b58d538a93ebd7caf0bff19922cc18d8fe37116c049bca34d4",
+      "bytes": 64685
+    },
+    "site/ru/posts/swallows_and_infusoria/index.html": {
+      "sha256": "8c99ef5d1229642f0e7bf3f478d8a95b1765e8446942267489fa3609b9aceaf5",
+      "bytes": 20378
+    },
+    "site/ru/posts/twigs_and_sticks/index.html": {
+      "sha256": "d943a0fddc9bbdca5f4ccbfcd4a94ecb96b9dcd6d8326770349d13646910b443",
+      "bytes": 138452
+    }
+  },
+  "warnings": [
+    "Script requires review: /js/fossa-microscope-modern.js"
+  ],
+  "resources": [
+    "media.json",
+    "PaperMod-LICENSE.txt",
+    "reader.css",
+    "reader.js",
+    "site/assets/css/stylesheet.5d16606b3b262f68dba4c8eb806dfa08d7cd61bea743e38c2c874dc48eaaecbb.css",
+    "site/css/carousel.css",
+    "site/css/custom.css",
+    "site/css/fossa-microscope-modern.css",
+    "site/css/fossa-toggle.css",
+    "site/css/tiff-stack.css",
+    "site/css/toggle.css",
+    "site/css/toggleblock.css",
+    "site/js/carousel.js",
+    "site/js/fossa-toggle.js",
+    "site/js/toggle.js"
+  ],
+  "update": {
+    "manifestUrl": "https://fossamethod.ru/reader/manifest.json",
+    "enabled": true
+  }
+}
