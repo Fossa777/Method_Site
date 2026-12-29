@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Грибы on Fossa Method</title>
+    <link>https://fossamethod.ru/ru/tags/%D0%B3%D1%80%D0%B8%D0%B1%D1%8B/</link>
+    <description>Recent content in Грибы on Fossa Method</description>
+    <generator>Hugo -- 0.147.2</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 14 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://fossamethod.ru/ru/tags/%D0%B3%D1%80%D0%B8%D0%B1%D1%8B/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cryptococcus-like структуры у рыб</title>
+      <link>https://fossamethod.ru/ru/posts/crypto/</link>
+      <pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/ru/posts/crypto/</guid>
+      <description>Округлые структуры с выраженным halo, морфологически сходные с криптококками. Разбор морфологии и ограничений интерпретации.</description>
+    </item>
+    <item>
+      <title>Грибные структуры у рыб: колонизация или инвазивный процесс</title>
+      <link>https://fossamethod.ru/ru/posts/fungi/</link>
+      <pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/ru/posts/fungi/</guid>
+      <description>Грибные структуры у рыб могут отражать как поверхностную колонизацию, так и инвазивный процесс. В статье рассматриваются морфологические признаки, локализация и диагностические критерии интерпретации.</description>
+    </item>
+  </channel>
+</rss>

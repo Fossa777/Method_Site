@@ -2,3 +2,6 @@
 *.js  text eol=lf
 *.html text eol=lf
 * text=auto
+
+# Reader revisions are verified byte for byte by the Android application.
+/reader/** -text
