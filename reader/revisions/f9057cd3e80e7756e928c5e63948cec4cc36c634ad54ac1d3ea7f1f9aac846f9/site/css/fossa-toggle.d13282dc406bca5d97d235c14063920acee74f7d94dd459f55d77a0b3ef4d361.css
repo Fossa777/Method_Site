@@ -1,0 +1,52 @@
+/* Only the new Myth / Reality controls. Existing Avers / Revers is untouched. */
+.fossa-mr > .fossa-mr__button {
+  display:block; box-sizing:border-box; width:33.333%; max-width:100%;
+  min-width:0; margin:16px auto 10px; padding:0; border:0;
+  border-radius:9px; background:transparent; color:inherit;
+  cursor:pointer; font:inherit; line-height:1; overflow:hidden;
+  -webkit-tap-highlight-color:transparent;
+}
+.fossa-mr > .fossa-mr__button:focus-visible { outline:2px solid #82aee3; outline-offset:4px; }
+.fossa-mr__button svg { display:block; width:100%; height:auto; aspect-ratio:9/4; margin:0; }
+.fossa-mr__fallback { display:block; padding:12px 6px; border:1px solid currentColor; border-radius:8px; line-height:1.4; }
+.fossa-mr > .fossa-mr__status { font-size:.82em; line-height:1.45; margin:0 auto 1.2em; text-align:center; color:var(--secondary,inherit); }
+.fossa-mr > .toggle-content[hidden] { display:none !important; }
+.fossa-mr__svg .mr-left { fill:#39332f; }
+.fossa-mr__svg .mr-right { fill:#292d31; }
+.fossa-mr__svg .mr-label-left { fill:#edc796; font-weight:700; }
+.fossa-mr__svg .mr-label-right { fill:#b4b8bc; font-weight:500; }
+.fossa-mr__svg .mr-scene { transform:translateX(0px); transition:transform .85s cubic-bezier(.22,.75,.22,1); }
+.fossa-mr__svg .mr-focus { filter:blur(2.4px); transition:filter .85s; }
+.fossa-mr__svg .mr-detail { opacity:.04; transition:opacity .8s; }
+.fossa-mr__svg .mr-left,.fossa-mr__svg .mr-right,.fossa-mr__svg .mr-label-left,.fossa-mr__svg .mr-label-right { transition:fill .55s; }
+.fossa-mr.is-reality .mr-left { fill:#292d31; }
+.fossa-mr.is-reality .mr-right { fill:#303e36; }
+.fossa-mr.is-reality .mr-label-left { fill:#b4b8bc; font-weight:500; }
+.fossa-mr.is-reality .mr-label-right { fill:#c4e3d3; font-weight:700; }
+.fossa-mr.is-reality .mr-scene { transform:translateX(180px); }
+.fossa-mr.is-reality .mr-focus { filter:blur(0px); }
+.fossa-mr.is-reality .mr-detail { opacity:1; }
+.fossa-mr__svg .mr-hand { fill:#626c6c; stroke:#929b98; }
+.fossa-mr__svg .mr-fish { fill:#626b62; stroke:#a5ae9f; }
+.fossa-mr__svg .mr-fin { fill:#505e57; }
+.fossa-mr__svg .mr-sky { fill:#424753; }
+.fossa-mr__svg .mr-ground { fill:#252b2b; }
+.fossa-mr__svg .mr-sun { fill:#e2e5df; }
+.fossa-mr__svg .mr-branches { stroke:#252728; }
+.fossa-mr__svg .mr-foliage { opacity:.08; }
+.fossa-mr__svg .mr-night { opacity:1; }
+.fossa-mr__svg :is(.mr-hand,.mr-fish,.mr-fin,.mr-sky,.mr-ground,.mr-sun,.mr-branches,.mr-foliage,.mr-night) { transition:fill .8s,stroke .8s,opacity .8s; }
+.fossa-mr.is-reality .mr-hand { fill:#b5967e; stroke:#d9bfa9; }
+.fossa-mr.is-reality .mr-fish { fill:#537d8c; stroke:#8fb4c0; }
+.fossa-mr.is-reality .mr-fin { fill:#c4ab65; }
+.fossa-mr.is-reality .mr-sky { fill:#8cafbd; }
+.fossa-mr.is-reality .mr-ground { fill:#79945e; }
+.fossa-mr.is-reality .mr-sun { fill:#f4d18a; }
+.fossa-mr.is-reality .mr-branches { stroke:#80634e; }
+.fossa-mr.is-reality .mr-foliage { opacity:1; }
+.fossa-mr.is-reality .mr-night { opacity:0; }
+.fossa-mr__svg .mr-piece { transform:translate(var(--mx),var(--my)) rotate(var(--angle)); transition:transform .85s cubic-bezier(.22,.75,.22,1); transition-delay:var(--delay); }
+.fossa-mr.is-reality .mr-piece { transform:translate(var(--rx),var(--ry)) rotate(0deg); }
+@media (max-width:1024px) { .fossa-mr > .fossa-mr__button { width:60%; } }
+@media (max-width:600px) { .fossa-mr > .fossa-mr__button { width:100%; } }
+@media (prefers-reduced-motion:reduce) { .fossa-mr__svg * { transition:none !important; } }
