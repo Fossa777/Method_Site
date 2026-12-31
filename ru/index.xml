@@ -6,8 +6,15 @@
     <description>Recent content on Fossa Method</description>
     <generator>Hugo -- 0.147.2</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://fossamethod.ru/ru/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Equilibrium</title>
+      <link>https://fossamethod.ru/ru/posts/equilibrium/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/ru/posts/equilibrium/</guid>
+      <description>Любое вмешательство меняет состояние системы. О равновесии, ресурсах и последствиях наших решений.</description>
+    </item>
     <item>
       <title>Зачем океанариуму база данных, если мы и так ведём журнал?</title>
       <link>https://fossamethod.ru/ru/posts/aquarium-data/</link>

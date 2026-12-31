@@ -6,8 +6,15 @@
     <description>Recent content on Fossa Method</description>
     <generator>Hugo -- 0.147.2</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://fossamethod.ru/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Equilibrium</title>
+      <link>https://fossamethod.ru/en/posts/equilibrium/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/en/posts/equilibrium/</guid>
+      <description>Every intervention changes the state of a system. On equilibrium, resources, and the consequences of our decisions.</description>
+    </item>
     <item>
       <title>We already keep a logbook. Why does a public aquarium need a database?</title>
       <link>https://fossamethod.ru/en/posts/aquarium-data/</link>
