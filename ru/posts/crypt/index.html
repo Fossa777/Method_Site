@@ -18,7 +18,9 @@
 <meta name="apple-mobile-web-app-title" content="FossaMethod">
 
 
-<link rel="manifest" href="https://fossamethod.ru/site.webmanifest">
+<link rel="manifest" href="https://fossamethod.ru/pwa/manifest-ru.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -68,7 +70,7 @@
 <link rel="stylesheet" href="https://fossamethod.ru/css/toggleblock.css">
 <link rel="stylesheet" href="https://fossamethod.ru/css/search.css">
 <link rel="stylesheet" href="https://fossamethod.ru/css/tiff-stack.css">
-<link rel="stylesheet" href="https://fossamethod.ru/css/relatedlinks.css">
+
 <script src="https://fossamethod.ru/js/toggle.js" defer></script>
 <script src="https://fossamethod.ru/js/fossa-transitions.js" defer></script>
 
@@ -92,6 +94,14 @@
 
   gtag('config', 'G-HDCYVRDEKK');
 </script>
+
+
+<meta name="fm-pwa-worker" content="/sw.js">
+<meta name="fm-pwa-article" content="/ru/posts/crypt/">
+<meta name="fm-pwa-title" content="Cryptocaryon irritans. Паразит, а не просто белые точки"><meta name="fm-pwa-cover" content="/images/covers/crypt_fish.webp">
+<link rel="stylesheet" href="https://fossamethod.ru/pwa/app.css">
+<script defer src="https://fossamethod.ru/pwa/store.js"></script>
+<script defer src="https://fossamethod.ru/pwa/app.js"></script>
 
 
 
@@ -738,39 +748,25 @@ document.addEventListener('DOMContentLoaded', () => {
   <h2>См. также</h2><br>
   
   <div class="related-links-items" style="display:flex; flex-wrap:wrap; align-items:flex-start; column-gap:16px; row-gap:12px;"><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/ru/posts/biotop/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Природные условия. Нужно ли<br>их воспроизводить?</a>
+        <a href="https://fossamethod.ru/ru/posts/health-is-not-sterility/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Здоровье не означает стерильность</a>
         <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/biotop.webp" alt="Природные условия. Нужно ли их воспроизводить?" loading="lazy">
+              <img src="https://fossamethod.ru/images/covers/health-is-not-sterility.webp" alt="Здоровье не означает стерильность" loading="lazy">
             </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Природные условия. Нужно ли их воспроизводить?</span><span class="hoverlink-desc">Всегда ли воспроизведение природного биотопа полезно для рыб? Устойчивость аквариумной среды, гуминовые вещества, кислотность, водообмен и …</span></span>
+            <span class="hoverlink-title">Здоровье не означает стерильность</span><span class="hoverlink-desc">Почему присутствие микроорганизмов и паразитов не всегда означает болезнь, иммунитет не обязан уничтожать их полностью, а применение …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/ru/posts/index_fish_scrab/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Традиции вместо науки III.<br>Интерпретация.</a>
+        <a href="https://fossamethod.ru/ru/posts/size/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Размер пациента не важен<br>/ почему рыбы не<br>умирают от диагностики</a>
         <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/index_fish_scrab.webp" alt="Традиции вместо науки III. Интерпретация." loading="lazy">
+              <img src="https://fossamethod.ru/images/covers/size.webp" alt="Размер пациента не важен / почему рыбы не умирают от диагностики" loading="lazy">
             </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Традиции вместо науки III. Интерпретация.</span><span class="hoverlink-desc">Рыба трётся о грунт — но действительно ли она «чешется», и тем более «чешет жабры»? Разбираем, где заканчивается наблюдение и начинается …</span></span>
+            <span class="hoverlink-title">Размер пациента не важен / почему рыбы не умирают от диагностики</span><span class="hoverlink-desc">Разбор мифа о смертельности диагностических процедур у рыб. Почему соскобы, мазки и осмотр являются нелетальными и в каких случаях рыбы …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/ru/posts/freshfish/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Когда поздно для вскрытия?</a>
+        <a href="https://fossamethod.ru/ru/posts/fossa-method/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Fossa Method.</a>
         <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/autopsy_fish.jpg" alt="Когда поздно для вскрытия?" loading="lazy">
+              <img src="https://fossamethod.ru/images/covers/fossa-method.webp" alt="Fossa Method." loading="lazy">
             </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Когда поздно для вскрытия?</span><span class="hoverlink-desc">Развенчиваем миф: почему вскрывать рыбу можно даже спустя несколько часов, а не только в первые 30 минут.</span></span>
-        </span>
-      </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/ru/posts/intracellular/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Гранулёмы и внутриклеточные агенты<br>у рыб</a>
-        <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/intracellular.webp" alt="Гранулёмы и внутриклеточные агенты у рыб" loading="lazy">
-            </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Гранулёмы и внутриклеточные агенты у рыб</span><span class="hoverlink-desc">Подборка реальных наблюдений: дрожжеподобные внутриклеточные структуры, эймерии, криптоспоридии и грибные формы у рыб.</span></span>
-        </span>
-      </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/ru/posts/crypto/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Cryptococcus-like структуры у рыб</a>
-        <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/Crypto.webp" alt="Cryptococcus-like структуры у рыб" loading="lazy">
-            </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Cryptococcus-like структуры у рыб</span><span class="hoverlink-desc">Округлые структуры с выраженным halo, морфологически сходные с криптококками. Разбор морфологии и ограничений интерпретации.</span></span>
+            <span class="hoverlink-title">Fossa Method.</span><span class="hoverlink-desc">Наблюдение, ограничения, модели, понимание и поиск механизмов. Попытка сформулировать принципы, которые лежат в основе диагностики, …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
         <a href="https://fossamethod.ru/ru/posts/goussia/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Кокцидии у рыб: Goussia</a>
@@ -778,6 +774,18 @@ document.addEventListener('DOMContentLoaded', () => {
               <img src="https://fossamethod.ru/images/covers/Goussia.webp" alt="Кокцидии у рыб: Goussia" loading="lazy">
             </span><span class="hoverlink-content">
             <span class="hoverlink-title">Кокцидии у рыб: Goussia</span><span class="hoverlink-desc">Кокцидии рода Goussia у рыб. Морфология ооцист, спороцист и споразоитов, диагностика и интерпретация микроскопических находок.</span></span>
+        </span>
+      </span><span class="hoverlink-wrap">
+        <a href="https://fossamethod.ru/ru/posts/for_everyone/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;"></a>
+        <span class="hoverlink-card"><span class="hoverlink-content">
+            <span class="hoverlink-title"></span><span class="hoverlink-desc">Рекомендация для всех не обязательно является оптимальным решением для каждого. Возьмём десять человек из одного района города и предложить …</span></span>
+        </span>
+      </span><span class="hoverlink-wrap">
+        <a href="https://fossamethod.ru/ru/posts/operation/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Хирургические операции на гидробионтах</a>
+        <span class="hoverlink-card"><span class="hoverlink-thumb">
+              <img src="https://fossamethod.ru/images/covers/Hirurg.webp" alt="Хирургические операции на гидробионтах" loading="lazy">
+            </span><span class="hoverlink-content">
+            <span class="hoverlink-title">Хирургические операции на гидробионтах</span><span class="hoverlink-desc">Руководство по проведению хирургических операций на рыбах</span></span>
         </span>
       </span></div>
 </section>
@@ -914,7 +922,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://fossamethod.ru/ru/">Fossa Method</a></span> · 
+        <span>&copy; 2027 <a href="https://fossamethod.ru/ru/">Fossa Method</a></span> · 
 
 <span>
         <a href="https://fossamethod.ru/ru/contact/">Контакты</a> · 
@@ -1352,6 +1360,8 @@ document.addEventListener("DOMContentLoaded", function () {
         <li><a href="https://fossamethod.ru/ru/posts/smear/">Когда микроскопия мазка важнее бакпосева?</a></li>
       
         <li><a href="https://fossamethod.ru/ru/posts/crypt/">Cryptocaryon irritans. Паразит, а не просто белые точки</a></li>
+      
+        <li><a href="https://fossamethod.ru/ru/posts/for_everyone/"></a></li>
       
         <li><a href="https://fossamethod.ru/ru/microscope-collection/audouinella_10x-sc_imagej/">«Нитчатая красная водоросль (предположительно Audouinella sp.)» — 10×</a></li>
       

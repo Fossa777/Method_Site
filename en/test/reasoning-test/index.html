@@ -18,7 +18,9 @@
 <meta name="apple-mobile-web-app-title" content="FossaMethod">
 
 
-<link rel="manifest" href="https://fossamethod.ru/site.webmanifest">
+<link rel="manifest" href="https://fossamethod.ru/pwa/manifest-en.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -70,7 +72,7 @@
 <link rel="stylesheet" href="https://fossamethod.ru/css/toggleblock.css">
 <link rel="stylesheet" href="https://fossamethod.ru/css/search.css">
 <link rel="stylesheet" href="https://fossamethod.ru/css/tiff-stack.css">
-<link rel="stylesheet" href="https://fossamethod.ru/css/relatedlinks.css">
+
 <script src="https://fossamethod.ru/js/toggle.js" defer></script>
 <script src="https://fossamethod.ru/js/fossa-transitions.js" defer></script>
 
@@ -94,6 +96,12 @@
 
   gtag('config', 'G-HDCYVRDEKK');
 </script>
+
+
+<meta name="fm-pwa-worker" content="/sw.js">
+<link rel="stylesheet" href="https://fossamethod.ru/pwa/app.css">
+<script defer src="https://fossamethod.ru/pwa/store.js"></script>
+<script defer src="https://fossamethod.ru/pwa/app.js"></script>
 
 
 
@@ -479,18 +487,25 @@ document.addEventListener('DOMContentLoaded', () => {
             <span class="hoverlink-title">Flying Elephants</span><span class="hoverlink-desc">Why science requires more than an elegant hypothesis. The role of photographs, videos, specimens, and primary data in building and verifying …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/en/posts/index_granulomas/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Traditions Instead of Science<br>IV. Diagnosis.</a>
+        <a href="https://fossamethod.ru/en/posts/ai_forever/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">What Is Your Evidence?</a>
         <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/index_granulomas.webp" alt="Traditions Instead of Science IV. Diagnosis." loading="lazy">
+              <img src="https://fossamethod.ru/images/covers/ai_forever.webp" alt="What Is Your Evidence?" loading="lazy">
             </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Traditions Instead of Science IV. Diagnosis.</span><span class="hoverlink-desc">Granulomas, necrosis, and mycobacteriosis in fish: why similar morphological findings do not imply the same etiology and cannot, on their …</span></span>
+            <span class="hoverlink-title">What Is Your Evidence?</span><span class="hoverlink-desc">Why photographs, videos, and polished explanations are no longer enough in the age of generative AI. A practical look at provenance, …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/en/posts/twigs_and_sticks/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Twigs and Rods. Who<br>Are We Looking at<br>in This Specimen?</a>
+        <a href="https://fossamethod.ru/en/posts/fungi/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Fungal structures in fish:<br>colonization or invasive process</a>
         <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/twigs_and_sticks.webp" alt="Twigs and Rods. Who Are We Looking at in This Specimen?" loading="lazy">
+              <img src="https://fossamethod.ru/images/covers/Fungi.webp" alt="Fungal structures in fish: colonization or invasive process" loading="lazy">
             </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Twigs and Rods. Who Are We Looking at in This Specimen?</span><span class="hoverlink-desc">Nocardia and Mycobacterium in fish: comparing morphology, acid-fastness, pathogenicity, and antibiotic resistance, and understanding the …</span></span>
+            <span class="hoverlink-title">Fungal structures in fish: colonization or invasive process</span><span class="hoverlink-desc">Fungal structures in fish may represent either surface colonization or an invasive process. This article discusses morphological features, …</span></span>
+        </span>
+      </span><span class="hoverlink-wrap">
+        <a href="https://fossamethod.ru/en/posts/crypt/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Cryptocaryon irritans: Not Just<br>White Spots</a>
+        <span class="hoverlink-card"><span class="hoverlink-thumb">
+              <img src="https://fossamethod.ru/images/covers/crypt_fish.webp" alt="Cryptocaryon irritans: Not Just White Spots" loading="lazy">
+            </span><span class="hoverlink-content">
+            <span class="hoverlink-title">Cryptocaryon irritans: Not Just White Spots</span><span class="hoverlink-desc">Cryptocaryon irritans. is a ciliated protozoan parasite, often visible to the naked eye. Tangs, butterflyfish, and boxfish are particularly …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
         <a href="https://fossamethod.ru/en/posts/science/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Scientific Method. A Practical<br>Guide.</a>
@@ -500,18 +515,11 @@ document.addEventListener('DOMContentLoaded', () => {
             <span class="hoverlink-title">Scientific Method. A Practical Guide.</span><span class="hoverlink-desc">How knowledge is formed, why confidence often outpaces understanding, and how the scientific method helps distinguish observation from …</span></span>
         </span>
       </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/en/posts/bubble_diagnoz/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Gas Bubble Disease. Part<br>II. Consequences.</a>
+        <a href="https://fossamethod.ru/en/posts/index_fish_scrab/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Traditions Instead of Science.<br>III</a>
         <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/Bublle2.webp" alt="Gas Bubble Disease. Part II. Consequences." loading="lazy">
+              <img src="https://fossamethod.ru/images/covers/index_fish_scrab.webp" alt="Traditions Instead of Science. III" loading="lazy">
             </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Gas Bubble Disease. Part II. Consequences.</span><span class="hoverlink-desc">Comparison of normal and pathological findings in fish necropsy: liver, kidney, gills, and brain. How to distinguish acceptable variation …</span></span>
-        </span>
-      </span><span class="hoverlink-wrap">
-        <a href="https://fossamethod.ru/en/posts/crypt/" class="hoverlink-trigger" style="display:inline-block; white-space:normal; line-height:1.4; text-align:left;">Cryptocaryon irritans: Not Just<br>White Spots</a>
-        <span class="hoverlink-card"><span class="hoverlink-thumb">
-              <img src="https://fossamethod.ru/images/covers/crypt_fish.webp" alt="Cryptocaryon irritans: Not Just White Spots" loading="lazy">
-            </span><span class="hoverlink-content">
-            <span class="hoverlink-title">Cryptocaryon irritans: Not Just White Spots</span><span class="hoverlink-desc">Cryptocaryon irritans. is a ciliated protozoan parasite, often visible to the naked eye. Tangs, butterflyfish, and boxfish are particularly …</span></span>
+            <span class="hoverlink-title">Traditions Instead of Science. III</span><span class="hoverlink-desc">A fish rubs against the substrate — but is it really “itching,” let alone “scratching its gills”? We examine where observation ends and …</span></span>
         </span>
       </span></div>
 </section>
@@ -658,7 +666,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://fossamethod.ru/en/">Fossa Method</a></span> · 
+        <span>&copy; 2027 <a href="https://fossamethod.ru/en/">Fossa Method</a></span> · 
 
 <span>
         <a href="https://fossamethod.ru/ru/contact/">Контакты</a> · 
