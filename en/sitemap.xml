@@ -2,6 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://fossamethod.ru/en/posts/for_everyone/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://fossamethod.ru/ru/posts/for_everyone/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://fossamethod.ru/en/posts/for_everyone/"
+                />
+  </url><url>
     <loc>https://fossamethod.ru/en/posts/equilibrium/</loc>
     <lastmod>2026-12-30T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -276,7 +289,7 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/en/categories/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -288,11 +301,11 @@
                 href="https://fossamethod.ru/en/categories/"
                 />
   </url><url>
-    <loc>https://fossamethod.ru/en/tags/equilibrium/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <loc>https://fossamethod.ru/en/tags/diagnostics/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/en/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -304,8 +317,11 @@
                 href="https://fossamethod.ru/en/"
                 />
   </url><url>
+    <loc>https://fossamethod.ru/en/tags/limits-of-applicability/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://fossamethod.ru/en/categories/method/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -318,10 +334,10 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/en/tags/method/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/en/posts/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -333,11 +349,8 @@
                 href="https://fossamethod.ru/en/posts/"
                 />
   </url><url>
-    <loc>https://fossamethod.ru/en/tags/systems-approach/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://fossamethod.ru/en/tags/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -350,6 +363,12 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/en/tags/thinking/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/equilibrium/</loc>
+    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/en/tags/systems-approach/</loc>
     <lastmod>2026-12-30T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/en/tags/animal-records/</loc>
@@ -406,9 +425,6 @@
   </url><url>
     <loc>https://fossamethod.ru/en/tags/water-quality/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://fossamethod.ru/en/tags/diagnostics/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/en/tags/immunity/</loc>
     <lastmod>2026-12-01T00:00:00+00:00</lastmod>

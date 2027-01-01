@@ -2,6 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://fossamethod.ru/ru/posts/for_everyone/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://fossamethod.ru/en/posts/for_everyone/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://fossamethod.ru/ru/posts/for_everyone/"
+                />
+  </url><url>
     <loc>https://fossamethod.ru/ru/posts/equilibrium/</loc>
     <lastmod>2026-12-30T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -279,7 +292,7 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/ru/categories/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -292,7 +305,7 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/ru/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -305,7 +318,7 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/ru/posts/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -318,7 +331,7 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/ru/tags/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -330,8 +343,14 @@
                 href="https://fossamethod.ru/ru/tags/"
                 />
   </url><url>
+    <loc>https://fossamethod.ru/ru/tags/%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://fossamethod.ru/ru/tags/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://fossamethod.ru/ru/categories/method/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -344,10 +363,10 @@
                 />
   </url><url>
     <loc>https://fossamethod.ru/ru/tags/%D0%BC%D0%B5%D1%82%D0%BE%D0%B4/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/ru/tags/%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5/</loc>
-    <lastmod>2026-12-30T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/ru/tags/%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%D0%B2%D0%B5%D1%81%D0%B8%D0%B5/</loc>
     <lastmod>2026-12-30T00:00:00+00:00</lastmod>
@@ -409,9 +428,6 @@
   </url><url>
     <loc>https://fossamethod.ru/ru/tags/%D1%83%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D1%8C-%D1%81%D1%80%D0%B5%D0%B4%D1%8B/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://fossamethod.ru/ru/tags/%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://fossamethod.ru/ru/tags/%D0%B8%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%82%D0%B5%D1%82/</loc>
     <lastmod>2026-12-01T00:00:00+00:00</lastmod>
@@ -1113,8 +1129,6 @@
                 hreflang="ru"
                 href="https://fossamethod.ru/ru/posts/crypt/"
                 />
-  </url><url>
-    <loc>https://fossamethod.ru/ru/posts/for_everyone/</loc>
   </url><url>
     <loc>https://fossamethod.ru/ru/microscope-collection/audouinella_10x-sc_imagej/</loc>
     <priority>0</priority>

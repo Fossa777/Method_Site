@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Fossa Method</description>
     <generator>Hugo -- 0.147.2</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://fossamethod.ru/ru/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Для всех — не значит для каждого</title>
+      <link>https://fossamethod.ru/ru/posts/for_everyone/</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/ru/posts/for_everyone/</guid>
+      <description>Границы применимости универсальных рекомендаций и роль профессионального мышления в принятии решений.</description>
+    </item>
     <item>
       <title>Equilibrium</title>
       <link>https://fossamethod.ru/ru/posts/equilibrium/</link>
@@ -245,17 +252,6 @@
       <pubDate>Fri, 09 May 2025 00:00:00 +0000</pubDate>
       <guid>https://fossamethod.ru/ru/posts/crypt/</guid>
       <description>Научно обоснованный разбор биологии Cryptocaryon irritans: жизненный цикл, терминология tomont, theront, trophont, миф о «вездесущем паразите» и реальные механизмы распространения.</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://fossamethod.ru/ru/posts/for_everyone/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://fossamethod.ru/ru/posts/for_everyone/</guid>
-      <description>&lt;h4 id=&#34;рекомендация-для-всех-не-обязательно-является-оптимальным-решением-для-каждого&#34;&gt;Рекомендация для всех не обязательно является оптимальным решением для каждого.&lt;/h4&gt;
-&lt;p&gt;Возьмём десять человек из одного района города и предложить им выполнить небольшое, несложное задание?&lt;/p&gt;
-&lt;p&gt;А если взять пятьдесят человек из разных городов? Тысячу человек из разных стран?&lt;/p&gt;
-&lt;p&gt;Насколько разными окажутся результаты его выполнения? Сколько человек не поймут, что от них требуется? Сколько переспросят? А сколько будут уверены, что поняли всё правильно, хотя выполнят совершенно другое задание?&lt;/p&gt;
-&lt;p&gt;Сейчас даже не обязательно описывать само задание, чтобы понять: с увеличением числа участников и разнообразия их опыта возрастает вероятность получить различные результаты.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
