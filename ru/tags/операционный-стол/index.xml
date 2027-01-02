@@ -1,1 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Операционный Стол on Fossa Method</title><link>https://fossamethod.ru/ru/tags/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%BE%D0%BB/</link><description>Recent content in Операционный Стол on Fossa Method</description><generator>Hugo -- 0.147.2</generator><language>ru</language><lastBuildDate>Sat, 30 Aug 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://fossamethod.ru/ru/tags/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%BE%D0%BB/index.xml" rel="self" type="application/rss+xml"/><item><title>Хирургические операции на гидробионтах</title><link>https://fossamethod.ru/ru/posts/operation/</link><pubDate>Sat, 30 Aug 2025 00:00:00 +0000</pubDate><guid>https://fossamethod.ru/ru/posts/operation/</guid><description>Руководство по проведению хирургических операций на рыбах</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Операционный Стол on Fossa Method</title>
+    <link>https://fossamethod.ru/ru/tags/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%BE%D0%BB/</link>
+    <description>Recent content in Операционный Стол on Fossa Method</description>
+    <generator>Hugo -- 0.147.2</generator>
+    <language>ru</language>
+    <lastBuildDate>Sat, 30 Aug 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://fossamethod.ru/ru/tags/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%BE%D0%BB/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Хирургические операции на гидробионтах</title>
+      <link>https://fossamethod.ru/ru/posts/operation/</link>
+      <pubDate>Sat, 30 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/ru/posts/operation/</guid>
+      <description>Руководство по проведению хирургических операций на рыбах</description>
+    </item>
+  </channel>
+</rss>

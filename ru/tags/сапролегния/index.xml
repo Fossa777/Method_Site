@@ -1,1 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Сапролегния on Fossa Method</title><link>https://fossamethod.ru/ru/tags/%D1%81%D0%B0%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D0%B3%D0%BD%D0%B8%D1%8F/</link><description>Recent content in Сапролегния on Fossa Method</description><generator>Hugo -- 0.147.2</generator><language>ru</language><lastBuildDate>Sat, 07 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://fossamethod.ru/ru/tags/%D1%81%D0%B0%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D0%B3%D0%BD%D0%B8%D1%8F/index.xml" rel="self" type="application/rss+xml"/><item><title>Ласточки и инфузории</title><link>https://fossamethod.ru/ru/posts/swallows_and_infusoria/</link><pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate><guid>https://fossamethod.ru/ru/posts/swallows_and_infusoria/</guid><description>Почему ласточки летают низко, при чём здесь инфузории и сапролегния и как не перепутать наблюдение с причиной заболевания рыб.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Сапролегния on Fossa Method</title>
+    <link>https://fossamethod.ru/ru/tags/%D1%81%D0%B0%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D0%B3%D0%BD%D0%B8%D1%8F/</link>
+    <description>Recent content in Сапролегния on Fossa Method</description>
+    <generator>Hugo -- 0.147.2</generator>
+    <language>ru</language>
+    <lastBuildDate>Sat, 07 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://fossamethod.ru/ru/tags/%D1%81%D0%B0%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D0%B3%D0%BD%D0%B8%D1%8F/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ласточки и инфузории</title>
+      <link>https://fossamethod.ru/ru/posts/swallows_and_infusoria/</link>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/ru/posts/swallows_and_infusoria/</guid>
+      <description>Почему ласточки летают низко, при чём здесь инфузории и сапролегния и как не перепутать наблюдение с причиной заболевания рыб.</description>
+    </item>
+  </channel>
+</rss>

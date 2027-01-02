@@ -1,1 +1,26 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Белые Точки on Fossa Method</title><link>https://fossamethod.ru/ru/tags/%D0%B1%D0%B5%D0%BB%D1%8B%D0%B5-%D1%82%D0%BE%D1%87%D0%BA%D0%B8/</link><description>Recent content in Белые Точки on Fossa Method</description><generator>Hugo -- 0.147.2</generator><language>ru</language><lastBuildDate>Thu, 05 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://fossamethod.ru/ru/tags/%D0%B1%D0%B5%D0%BB%D1%8B%D0%B5-%D1%82%D0%BE%D1%87%D0%BA%D0%B8/index.xml" rel="self" type="application/rss+xml"/><item><title>Ихтиофтириоз без мифов</title><link>https://fossamethod.ru/ru/posts/ichthyophthirius/</link><pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate><guid>https://fossamethod.ru/ru/posts/ichthyophthirius/</guid><description>Разбор биологии Ichthyophthirius multifiliis жизненный цикл, терминология цисты, миф о вездесущем паразите и реальные механизмы распространения.</description></item><item><title>Cryptocaryon irritans. Паразит, а не просто белые точки</title><link>https://fossamethod.ru/ru/posts/crypt/</link><pubDate>Fri, 09 May 2025 00:00:00 +0000</pubDate><guid>https://fossamethod.ru/ru/posts/crypt/</guid><description>Научно обоснованный разбор биологии Cryptocaryon irritans: жизненный цикл, терминология tomont, theront, trophont, миф о «вездесущем паразите» и реальные механизмы распространения.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Белые Точки on Fossa Method</title>
+    <link>https://fossamethod.ru/ru/tags/%D0%B1%D0%B5%D0%BB%D1%8B%D0%B5-%D1%82%D0%BE%D1%87%D0%BA%D0%B8/</link>
+    <description>Recent content in Белые Точки on Fossa Method</description>
+    <generator>Hugo -- 0.147.2</generator>
+    <language>ru</language>
+    <lastBuildDate>Thu, 05 Feb 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://fossamethod.ru/ru/tags/%D0%B1%D0%B5%D0%BB%D1%8B%D0%B5-%D1%82%D0%BE%D1%87%D0%BA%D0%B8/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ихтиофтириоз без мифов</title>
+      <link>https://fossamethod.ru/ru/posts/ichthyophthirius/</link>
+      <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/ru/posts/ichthyophthirius/</guid>
+      <description>Разбор биологии Ichthyophthirius multifiliis жизненный цикл, терминология цисты, миф о вездесущем паразите и реальные механизмы распространения.</description>
+    </item>
+    <item>
+      <title>Cryptocaryon irritans. Паразит, а не просто белые точки</title>
+      <link>https://fossamethod.ru/ru/posts/crypt/</link>
+      <pubDate>Fri, 09 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://fossamethod.ru/ru/posts/crypt/</guid>
+      <description>Научно обоснованный разбор биологии Cryptocaryon irritans: жизненный цикл, терминология tomont, theront, trophont, миф о «вездесущем паразите» и реальные механизмы распространения.</description>
+    </item>
+  </channel>
+</rss>
